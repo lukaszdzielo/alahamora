@@ -66,7 +66,7 @@ export default function Footer({ reviews }) {
         <p>
           Realizacja:{' '}
           <a className="footer__credit" href="https://lukaszdzielo.github.io/" target="_blank" rel="noopener">
-            LD
+            Lukasz Dzielo
           </a>
         </p>
       </div>

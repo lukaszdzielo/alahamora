@@ -74,7 +74,7 @@ export default function LocationPicker({ cities }) {
           <p>
             Realizacja:{' '}
             <a className="picker__credit" href="https://lukaszdzielo.github.io/" target="_blank" rel="noopener">
-              LD
+              Lukasz Dzielo
             </a>
           </p>
         </div>
