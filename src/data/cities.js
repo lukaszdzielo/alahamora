@@ -11,7 +11,7 @@ import krakowPinkTea from '@/assets/img/gliwice-pink-tea.webp';
 import krakowCamera from '@/assets/img/krakow-camera.webp'; // AI, 04.12
 import krakowBall from '@/assets/img/krakow-crystal-ball.webp'; // AI, 04.12
 import krakowTeapot from '@/assets/img/krakow-teapot.webp'; // AI, 04.12
-import krakowPortraits from '@/assets/img/gliwice-portraits.webp';
+import krakowPortraits from '@/assets/img/krakow-portraits.webp'; // AI, 04.12
 import krakowPlates from '@/assets/img/gliwice-brass-plates.webp';
 import krakowKlub from '@/assets/img/krakow-kids-corner.webp'; // AI, 04.12
 import krakowTelefon from '@/assets/img/krakow-games.webp'; // AI, 04.12
@@ -118,7 +118,7 @@ export const cities = {
       // ramy: kolejno dla 12 miejsc na ścianie (patrz Gallery.jsx)
       frames: ['silver-orn', 'black', 'gothic-gold', 'oval-wood', 'wood', 'arch-silver', 'black-orn-gold', 'oval-gold', 'gothic-black', 'gold', 'wood-orn', 'bronze'],
       items: [
-        { img: krakowPortraits, caption: 'Galeria portretów', fx: { flicker: [[34, 40, 9], [50, 12, 12]] } },
+        { img: krakowPortraits, caption: 'Galeria portretów', fx: { flicker: [[30.5, 19, 9], [70.5, 30.5, 8]] } }, // kinkiety
         { img: krakowPlates, caption: 'Mosiężne talerze', fx: { twinkle: 4, gleam: true } },
         { img: krakowFace, caption: 'Kamienna twarz', fx: { dust: 2, flicker: [[9, 45, 12], [80, 47, 12]] } },
         { img: krakowBall, alt: 'Kryształowa kula', fx: { twinkle: 5 } },
