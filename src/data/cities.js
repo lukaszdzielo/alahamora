@@ -223,7 +223,7 @@ export const cities = {
         { img: katowiceSconces, caption: 'Kinkiety', fx: { flicker: [[33, 18, 22], [82, 15, 20]] } },
         { img: katowiceDoors, caption: 'Drzwi do innych światów', fx: { twinkle: 11, flicker: [[73, 34, 9]] } },
         { img: katowicePortraits, alt: 'Obrazy w złotych ramach', fx: { dust: 5 } },
-        { img: katowicePlate, caption: 'Stara zastawa', fx: { gleam: true } },
+        { img: katowicePlate, caption: 'Wróżba z fusów', fx: { gleam: true } },
         { img: katowiceLanterns, caption: 'Lampiony', fx: { flicker: [[17, 55, 26], [91, 60, 20]], dust: 5 } },
         { img: katowiceBooth, caption: 'Ciche loże', fx: { flicker: [[51, 36, 12]] } }, // lampka na stole
         { img: foodCake, alt: 'Ciasto z magicznej kawiarni', fx: { twinkle: 2 } },
