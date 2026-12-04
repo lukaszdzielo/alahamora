@@ -69,7 +69,7 @@ export const cities = {
       icon: 'door',
       title: 'Od teraz wchodzisz bez wejściówek',
       text: 'Możesz wpaść spontanicznie na kawę, deser lub obiad. Rezerwacja przyda się przy większej grupie.',
-      button: { label: 'Zarezerwuj stolik', href: '#kontakt' },
+      button: { label: 'Zarezerwuj stolik', href: null }, // rezerwacje – na razie nieaktywny
     },
     features: {
       id: 'gildia',

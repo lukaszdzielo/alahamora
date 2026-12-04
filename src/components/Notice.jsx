@@ -16,7 +16,7 @@ export default function Notice({ notice }) {
           <strong>{notice.title}</strong>
           <span>{notice.text}</span>
         </div>
-        {href.startsWith('#') ? (
+        {href?.startsWith('#') ? (
           <ScrollLink className="btn" href={href}>
             {label}
           </ScrollLink>
