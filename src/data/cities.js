@@ -24,7 +24,7 @@ import katowiceNook from '@/assets/img/katowice-table-nook.webp';
 import foodCake from '@/assets/img/food-cake.webp';
 import foodBeet from '@/assets/img/food-beet-dish.webp';
 import katowiceNapoje from '@/assets/img/katowice-drinks.webp'; // AI, 04.12
-import katowiceWege from '@/assets/img/katowice-wege.webp'; // alahamora.pl alahamora_duze-17 (ziemniak z fetą i sałatą), kadr 3:4
+import katowiceWege from '@/assets/img/katowice-veggie.webp'; // AI, 04.12
 
 import foodMysticat from '@/assets/img/food-mysticat.webp';
 import foodBagel from '@/assets/img/food-rainbow-bagel.webp';
