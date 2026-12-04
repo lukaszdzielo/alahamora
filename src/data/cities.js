@@ -20,7 +20,7 @@ import katowiceHero from '@/assets/img/katowice-hero.webp'; // AI (Gemini), 04.1
 import katowicePortraits from '@/assets/img/katowice-portraits.webp'; // AI, 04.12
 import katowiceBooth from '@/assets/img/katowice-booth.webp'; // AI, 04.12
 import katowicePlate from '@/assets/img/katowice-flower-tea.webp'; // AI, 04.12
-import katowiceNook from '@/assets/img/katowice-table-nook.webp';
+import katowiceNook from '@/assets/img/katowice-cellar.webp'; // AI, 04.12
 import foodCake from '@/assets/img/food-cake.webp';
 import foodBeet from '@/assets/img/food-beet-dish.webp';
 import katowiceNapoje from '@/assets/img/katowice-drinks.webp'; // AI, 04.12
