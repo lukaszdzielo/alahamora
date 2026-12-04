@@ -36,7 +36,7 @@ import katowiceDoors from '@/assets/img/katowice-doors.webp';
 import katowiceLanterns from '@/assets/img/katowice-lanterns.webp';
 import katowiceMoss from '@/assets/img/katowice-moss-wall.webp';
 // mapy okolicy: OpenStreetMap (OpenFreeMap, styl „liberty” przekolorowany na pergamin), środek = coords lokalu
-import krakowMap from '@/assets/img/mapa/osm-gliwice.webp';
+import krakowMap from '@/assets/img/mapa/osm-krakow.webp';
 import katowiceMap from '@/assets/img/mapa/osm-katowice.webp';
 
 // gallery.items[].fx = drobne efekty na zdjęciu (opis w components/GalleryFx.jsx)
@@ -137,7 +137,7 @@ export const cities = {
       lead: 'Bez wejściówek i bez planowania. Drzwi Gildii są otwarte codziennie od południa.',
       hoursLong: 'Poniedziałek–niedziela, 12:00–21:00',
       mapQuery: 'ul. Józefa 18, Kraków',
-      coords: [50.2967827, 18.6714271], // punkt lokalu z Google Maps – środek mapy i miejsce pieczęci
+      coords: [50.050717, 19.9446858], // ul. Józefa 18 (Nominatim/OSM) – środek mapy i miejsce pieczęci
       mapImg: krakowMap, // statyczna mapa OSM 1200×1200 (środek = coords)
       seal: 'red', // kolor pieczęci na mapie: 'red' | 'green' (kolory Krakowa) | 'navy' (kolory Katowic)
       mapsUrl: 'https://www.google.com/maps/search/?api=1&query=ul.+J%C3%B3zefa+18+Krak%C3%B3w',
@@ -238,7 +238,7 @@ export const cities = {
       lead: 'Znajdziesz nas przy ulicy Stawowej, kilka minut spacerem od Rynku i dworca.',
       hoursLong: 'Poniedziałek–niedziela, 12:00–21:00',
       mapQuery: 'ul. Stawowa 7, Katowice',
-      coords: [50.2572143, 19.0253965],
+      coords: [50.2603819, 19.0180331], // ul. Stawowa 7 (Nominatim/OSM)
       mapImg: katowiceMap,
       seal: 'red', // 'red' | 'green' | 'navy'
       mapsUrl: 'https://www.google.com/maps/search/?api=1&query=ul.+Stawowa+7+Katowice',
