@@ -28,7 +28,7 @@ import katowiceWege from '@/assets/img/katowice-wege.webp'; // alahamora.pl alah
 
 import foodMysticat from '@/assets/img/food-mysticat.webp';
 import foodBagel from '@/assets/img/food-rainbow-bagel.webp';
-import krakowPotions from '@/assets/img/gliwice-potions.webp';
+import krakowPotions from '@/assets/img/krakow-potions.webp'; // AI, 04.12
 import krakowFace from '@/assets/img/gliwice-stone-face.webp';
 import katowiceBlueHall from '@/assets/img/katowice-blue-hall.webp';
 import katowiceSconces from '@/assets/img/katowice-sconces.webp';
