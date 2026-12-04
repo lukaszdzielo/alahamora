@@ -7,7 +7,7 @@ export default function Header({ city }) {
     <header className="header">
       <div className="wrap header__inner">
         <Link href={`/${city.slug}/`} className="header__logo" aria-label={`Dormitorium ${city.name} – strona główna`}>
-          <Logo sub={city.name} />
+          <Logo />
         </Link>
         <HeaderMenu nav={city.nav} />
       </div>
