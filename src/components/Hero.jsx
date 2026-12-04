@@ -58,7 +58,7 @@ export default function Hero({ city }) {
         <ul className="hero__facts">
           <li><Icon name="clock" size={17} />{hours}</li>
           <li><Icon name="pin" size={17} />{addressShort}</li>
-          <li><Icon name="phone" size={17} /><a href={`tel:${phone.replace(/\s/g, '')}`}>{phone}</a></li>
+          <li><Icon name="phone" size={17} />{phone}</li>
         </ul>
       </div>
     </section>

@@ -38,7 +38,7 @@ export default function Footer({ reviews }) {
         <ul className="footer__social">
           {Object.entries(social).map(([key, href]) => (
             <li key={key}>
-              <a href={href} target="_blank" rel="noopener" aria-label={labels[key]}>
+              <a {...(href ? { href, target: '_blank', rel: 'noopener' } : { 'aria-disabled': 'true', title: 'Wkrótce' })} aria-label={labels[key]}>
                 {icons[key]}
               </a>
             </li>
@@ -46,7 +46,7 @@ export default function Footer({ reviews }) {
           {/* opinie Google – zamiast samej ikony „G” (u nich wygląda jak stary Google+) czytelny przycisk z gwiazdką */}
           {reviews && (
             <li className="footer__reviews">
-              <a href={reviews.href} target="_blank" rel="noopener">
+              <a {...(reviews.href ? { href: reviews.href, target: '_blank', rel: 'noopener' } : { 'aria-disabled': 'true', title: 'Wkrótce' })}>
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
                   <path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 16.8l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z" />
                 </svg>

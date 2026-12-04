@@ -15,7 +15,7 @@ export function organizationSchema() {
     url: abs('/'),
     logo: abs('/icon.png'),
     image: abs('/og/og.jpg'),
-    sameAs: Object.values(social),
+    sameAs: Object.values(social).filter(Boolean),
     subOrganization: Object.values(cities).map((c) => ({ '@id': abs(`/${c.slug}/#lokal`) })),
   };
 }
@@ -50,7 +50,7 @@ export function citySchema(city) {
       },
     ],
     acceptsReservations: true,
-    sameAs: Object.values(social),
+    sameAs: Object.values(social).filter(Boolean),
     parentOrganization: { '@id': ORG_ID },
   };
 }

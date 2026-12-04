@@ -61,16 +61,15 @@ export const cities = {
     },
     address: 'ul. Józefa 18, Kraków',
     addressShort: 'ul. Józefa 18',
-    phone: '+48 572 583 102',
-    email: 'gliwice@alahamora.pl',
+    phone: '+48 12 000 00 00', // fikcyjny – wyświetlany jako tekst
+    email: 'krakow@dormitorium.pl', // fikcyjny – wyświetlany jako tekst
     hours: 'Codziennie 12:00–21:00',
     openingHours: { opens: '12:00', closes: '21:00' }, // codziennie – do danych strukturalnych
-    reserveUrl: 'https://alahamora.pl/rezerwacje-gliwice/',
     notice: {
       icon: 'door',
       title: 'Od teraz wchodzisz bez wejściówek',
       text: 'Możesz wpaść spontanicznie na kawę, deser lub obiad. Rezerwacja przyda się przy większej grupie.',
-      button: { label: 'Zarezerwuj stolik', href: 'https://alahamora.pl/rezerwacje-gliwice/' },
+      button: { label: 'Zarezerwuj stolik', href: '#kontakt' },
     },
     features: {
       id: 'gildia',
@@ -143,8 +142,8 @@ export const cities = {
       seal: 'red', // kolor pieczęci na mapie: 'red' | 'green' (kolory Krakowa) | 'navy' (kolory Katowic)
       mapsUrl: 'https://www.google.com/maps/search/?api=1&query=ul.+J%C3%B3zefa+18+Krak%C3%B3w',
       // link z ich stopki (ikona „G”) – okno „Napisz opinię” wizytówki Google
-      reviews: { href: 'https://g.page/r/CZEjM5J9BPUeEBM/review', label: 'Oceń nas w Google' },
-      other: { slug: 'katowice', img: katowicePortraits, title: 'Zajrzyj też do Katowic', text: 'Magiczna kawiarnia przy Mariackiej Tylnej: bubble tea i ruchome obrazy.' },
+      reviews: { href: null, label: 'Oceń nas w Google' }, // lokal fikcyjny – przycisk nieaktywny
+      other: { slug: 'katowice', img: katowicePortraits, title: 'Zajrzyj też do Katowic', text: 'Magiczna kawiarnia przy Stawowej: bubble tea i ruchome obrazy.' },
     },
     effects: { lamps: false, revelio: true },
     revelio: krakowRevelio, // ukryte rysunki pod różdżką (src/data/revelio.js)
@@ -166,13 +165,12 @@ export const cities = {
       alt: 'Granatowa sala z obrazami w złotych ramach',
       position: '70% 40%',
     },
-    address: 'ul. Mariacka Tylna 5a, Katowice',
-    addressShort: 'Mariacka Tylna 5a',
-    phone: '+48 786 432 211',
-    email: 'kontakt@alahamora.pl',
+    address: 'ul. Stawowa 7, Katowice',
+    addressShort: 'ul. Stawowa 7',
+    phone: '+48 32 000 00 00', // fikcyjny – wyświetlany jako tekst
+    email: 'katowice@dormitorium.pl', // fikcyjny – wyświetlany jako tekst
     hours: 'Codziennie 12:00–21:00',
     openingHours: { opens: '12:00', closes: '21:00' },
-    reserveUrl: 'https://alahamora.pl/rezerwacje/',
     notice: {
       icon: 'school',
       title: 'Wyjście klasowe za 10 zł od osoby',
@@ -237,15 +235,14 @@ export const cities = {
     },
     contact: {
       title: 'Odwiedź nas w Katowicach',
-      lead: 'Znajdziesz nas w podwórku przy ulicy Mariackiej Tylnej, kilka minut spacerem od Rynku.',
+      lead: 'Znajdziesz nas przy ulicy Stawowej, kilka minut spacerem od Rynku i dworca.',
       hoursLong: 'Poniedziałek–niedziela, 12:00–21:00',
-      mapQuery: 'Alahamora, Mariacka Tylna 5a, 40-001 Katowice',
+      mapQuery: 'ul. Stawowa 7, Katowice',
       coords: [50.2572143, 19.0253965],
       mapImg: katowiceMap,
       seal: 'red', // 'red' | 'green' | 'navy'
-      mapsUrl: 'https://maps.app.goo.gl/dj2uHzEp8ATLQQyW8',
-      // w ich stopce Katowic ikona „G” prowadzi do wizytówki w Google Maps (tam są opinie)
-      reviews: { href: 'https://maps.app.goo.gl/dj2uHzEp8ATLQQyW8', label: 'Opinie w Google' },
+      mapsUrl: 'https://www.google.com/maps/search/?api=1&query=ul.+Stawowa+7+Katowice',
+      reviews: { href: null, label: 'Opinie w Google' }, // lokal fikcyjny – przycisk nieaktywny
       other: { slug: 'krakow', img: krakowHero, title: 'Zajrzyj też do Krakowa', text: 'Gildia Czarodziejów: zielone salony, klub dziecięcy i lody spaghetti.' },
     },
     effects: { lamps: true, revelio: false },
@@ -254,8 +251,9 @@ export const cities = {
 
 export const citySlugs = Object.keys(cities);
 
+// Profile marki – lokal fikcyjny, więc na razie bez adresów (ikony nieaktywne, „Wkrótce”).
 export const social = {
-  facebook: 'https://www.facebook.com/profile.php?id=100091798000880',
-  instagram: 'https://www.instagram.com/alahamora_official/',
-  tiktok: 'https://www.tiktok.com/@alahamora_official',
+  facebook: null,
+  instagram: null,
+  tiktok: null,
 };

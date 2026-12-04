@@ -2359,7 +2359,7 @@ a { color: inherit; }
       transition: color .3s, background .3s, border-color .3s;
 
       @media (hover: hover) and (pointer: fine) {
-        &:hover {
+        &:hover:not([aria-disabled='true']) {
           color: var(--accent-ink);
           background: var(--accent-light);
           border-color: var(--accent-light);

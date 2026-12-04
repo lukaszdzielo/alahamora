@@ -10,8 +10,9 @@ export default function Contact({ city, lamps }) {
   const rows = [
     ['pin', 'Adres', city.address],
     ['clock', 'Godziny otwarcia', contact.hoursLong],
-    ['phone', 'Telefon', <a key="t" href={`tel:${city.phone.replace(/\s/g, '')}`}>{city.phone}</a>],
-    ['mail', 'E-mail', <a key="m" href={`mailto:${city.email}`}>{city.email}</a>],
+    // lokal fikcyjny – telefon i e-mail jako zwykły tekst (bez tel:/mailto:)
+    ['phone', 'Telefon', city.phone],
+    ['mail', 'E-mail', city.email],
   ];
 
   return (
