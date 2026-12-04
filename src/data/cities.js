@@ -31,7 +31,7 @@ import foodBagel from '@/assets/img/food-rainbow-bagel.webp';
 import krakowPotions from '@/assets/img/krakow-potions.webp'; // AI, 04.12
 import krakowFace from '@/assets/img/krakow-stone-face.webp'; // AI, 04.12
 import katowiceBlueHall from '@/assets/img/katowice-blue-hall.webp';
-import katowiceSconces from '@/assets/img/katowice-sconces.webp';
+import katowiceSconces from '@/assets/img/katowice-sconces.webp'; // AI, 04.12
 import katowiceDoors from '@/assets/img/katowice-doors.webp';
 import katowiceLanterns from '@/assets/img/katowice-lanterns.webp';
 import katowiceMoss from '@/assets/img/katowice-moss-wall.webp';
@@ -220,7 +220,7 @@ export const cities = {
       frames: ['gold-orn', 'black-silver', 'gothic-silver', 'oval-wood', 'wood', 'arch-gold', 'black-orn', 'oval-silver', 'gothic-black', 'silver', 'wood-orn', 'pewter'],
       items: [
         { img: katowiceBlueHall, caption: 'Granatowa sala', fx: { twinkle: 3 } },
-        { img: katowiceSconces, caption: 'Kinkiety', fx: { flicker: [[33, 18, 22], [82, 15, 20]] } },
+        { img: katowiceSconces, caption: 'Kinkiety', fx: { flicker: [[37.5, 33, 18], [70, 42, 14]] } }, // żarówki kinkietów
         { img: katowiceDoors, caption: 'Drzwi do innych światów', fx: { twinkle: 11, flicker: [[73, 34, 9]] } },
         { img: katowicePortraits, alt: 'Obrazy w złotych ramach', fx: { dust: 5 } },
         { img: katowicePlate, caption: 'Wróżba z fusów', fx: { gleam: true } },
