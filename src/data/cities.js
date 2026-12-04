@@ -14,7 +14,7 @@ import krakowTeapot from '@/assets/img/gliwice-teapot.webp';
 import krakowPortraits from '@/assets/img/gliwice-portraits.webp';
 import krakowPlates from '@/assets/img/gliwice-brass-plates.webp';
 import krakowKlub from '@/assets/img/krakow-kids-corner.webp'; // AI, 04.12
-import krakowTelefon from '@/assets/img/gliwice-telefon.webp'; // zdjęcie z galerii alahamora.pl (DSA_7907), kadr pionowy
+import krakowTelefon from '@/assets/img/krakow-games.webp'; // AI, 04.12
 
 import katowiceHero from '@/assets/img/katowice-hero.webp'; // AI (Gemini), 04.12
 import katowicePortraits from '@/assets/img/katowice-moving-portraits.webp';
