@@ -2197,13 +2197,13 @@ a { color: inherit; }
   &:focus-visible .door__frame { outline: 2px solid var(--accent-light); outline-offset: 6px; }
 }
 
-/* ---------- Baner licencji „Otwórz z nami Alahamorę” (Licence.jsx) ---------- */
-.licence {
+/* ---------- Baner vouchera „Podaruj komuś trochę magii” (Voucher.jsx) ---------- */
+.voucher {
   position: relative;
   padding-bottom: clamp(70px, 8vw, 110px);
   background: var(--bg);
 
-  & .licence__card {
+  & .voucher__card {
     position: relative;
     display: grid;
     grid-template-columns: auto 1fr auto;
@@ -2229,15 +2229,15 @@ a { color: inherit; }
     }
   }
 
-  & .licence__key {
-    width: 110px;
-    height: 130px;
+  & .voucher__icon {
+    width: 132px;
+    aspect-ratio: 446 / 369; /* proporcje rysunku koperty */
     background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 55%, #fff), var(--accent) 45%, color-mix(in srgb, var(--accent) 65%, #000));
-    mask: var(--key) center / contain no-repeat;
+    mask: var(--icon) center / contain no-repeat;
     filter: drop-shadow(0 0 14px rgb(var(--line-rgb) / .5));
   }
 
-  & .licence__kicker {
+  & .voucher__kicker {
     display: block;
     margin-bottom: 8px;
     font: 600 12px/1 var(--font-display), serif;
@@ -2264,26 +2264,26 @@ a { color: inherit; }
   }
 
   /* tablet: przycisk pod tekstem (w trzech kolumnach tekst był ściśnięty do kilku słów w linii),
-     klucz po lewej na wysokość całości */
+     koperta po lewej na wysokość całości */
   @media (min-width: 761px) and (max-width: 1199px) {
-    & .licence__card {
+    & .voucher__card {
       grid-template-columns: auto 1fr;
       gap: 22px 36px;
 
-      & .licence__key { grid-row: span 2; }
+      & .voucher__icon { grid-row: span 2; }
       & .btn { justify-self: start; }
     }
   }
 
   @media (max-width: 760px) {
-    & .licence__card {
+    & .voucher__card {
       grid-template-columns: 1fr;
       justify-items: center;
       padding: 30px 22px;
       text-align: center;
     }
 
-    & .licence__key { width: 84px; height: 100px; }
+    & .voucher__icon { width: 104px; }
   }
 }
 
@@ -2291,7 +2291,7 @@ a { color: inherit; }
    maska/tło nie jest ustawione (przeglądarka nie pobiera pliku), a sam element jest ukryty –
    bez maski byłby pełnym prostokątem koloru. */
 .footer .footer__castle[data-lazy]:not([data-lazy='in']),
-.licence .licence__key[data-lazy]:not([data-lazy='in']),
+.voucher .voucher__icon[data-lazy]:not([data-lazy='in']),
 .rv[data-lazy]:not([data-lazy='in']) .rv__draw {
   mask: none;
   visibility: hidden;
