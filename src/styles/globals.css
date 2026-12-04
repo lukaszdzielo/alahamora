@@ -2773,6 +2773,10 @@ html[data-entering] .notice-wrap {
   bottom: 190px;
   margin-left: 180px; /* 240 px za końcem nagłówka – 60 px zapasu maski */
 }
+/* 900–999 px: długi nagłówek – „Psst…” bliżej, żeby nie dotykało prawej krawędzi ekranu */
+@media (min-width: 900px) and (max-width: 999px) {
+  .rv.rv--psst { margin-left: 140px; bottom: 215px; }
+}
 .rv.rv--mobile { display: none; }
 
 .rv.rv--hat {
@@ -2856,8 +2860,9 @@ html[data-entering] .notice-wrap {
   .features:has(.rv--hat) { padding-top: 190px; }
 }
 
-/* szerszy telefon / tablet (560–899 px): miejsca jest więcej, więc kapelusz wraca na koniec
-   nagłówka (mniejszy), a „Psst…” stoi obok jego czubka – jak na desktopie */
+/* szerszy telefon / tablet (560–899 px): kapelusz (mniejszy) wraca do nagłówka – siedzi NA końcu
+   napisu („…RIUM”), nie za nim, bo „Co czeka w Dormitorium” jest długie i kapelusz za napisem
+   wychodził za ekran; „Psst…” na lewo od jego czubka */
 @media (min-width: 560px) and (max-width: 899px) {
   .features:has(.rv--hat) { padding-top: 210px; }
   .features .rv.rv--mobile { display: none; }
@@ -2866,15 +2871,15 @@ html[data-entering] .notice-wrap {
     display: block;
     left: 100%;
     right: auto;
-    bottom: 16px;
-    margin-left: -50px; /* tuż za końcem nagłówka (+10 px), -60 px zapasu maski */
+    bottom: 34px; /* rondo tuż nad literami */
+    margin-left: -212px; /* prawy brzeg kapelusza ok. 20 px za końcem napisu (-60 px zapasu maski) */
   }
 
   .rv.rv--psst.rv--desktop {
     display: block;
     left: auto;
-    right: -74px; /* prawy brzeg napisu tuż przed czubkiem kapelusza */
-    bottom: 142px;
+    right: 88px; /* na lewo od czubka kapelusza */
+    bottom: 160px;
     margin: -60px;
 
     & .rv__ink { white-space: nowrap; max-width: none; }
