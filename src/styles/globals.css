@@ -81,6 +81,11 @@ html {
      i strona miasta (z przewijaniem) mają tę samą szerokość, więc zdjęcie po
      „wejściu w obraz” nie przesuwa się w bok */
   scrollbar-gutter: stable;
+  /* bez „kotwiczenia” przewijania: przy odświeżeniu Chrome przywraca pozycję względem elementu-kotwicy
+     (np. nagłówka), a ten w tym momencie startuje animacją rise-in przesunięty o 18 px – strona
+     zjeżdżała o 18 px w dół przy każdym odświeżeniu. Układ strony nie zmienia wysokości po wczytaniu,
+     więc kotwiczenie nie jest potrzebne. */
+  overflow-anchor: none;
 }
 
 body {
