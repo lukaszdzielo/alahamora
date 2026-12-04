@@ -33,7 +33,7 @@ import krakowFace from '@/assets/img/krakow-stone-face.webp'; // AI, 04.12
 import katowiceBlueHall from '@/assets/img/katowice-blue-hall.webp';
 import katowiceSconces from '@/assets/img/katowice-sconces.webp'; // AI, 04.12
 import katowiceDoors from '@/assets/img/katowice-doors.webp'; // AI, 04.12
-import katowiceLanterns from '@/assets/img/katowice-lanterns.webp';
+import katowiceLanterns from '@/assets/img/katowice-lanterns.webp'; // AI, 04.12
 import katowiceMoss from '@/assets/img/katowice-moss-wall.webp';
 // mapy okolicy: OpenStreetMap (OpenFreeMap, styl „liberty” przekolorowany na pergamin), środek = coords lokalu
 import krakowMap from '@/assets/img/mapa/osm-krakow.webp';
@@ -224,7 +224,7 @@ export const cities = {
         { img: katowiceDoors, caption: 'Drzwi do innych światów', fx: { twinkle: 11, flicker: [[54, 50, 10]] } }, // światło z uchylonych drzwi
         { img: katowicePortraits, alt: 'Obrazy w złotych ramach', fx: { dust: 5 } },
         { img: katowicePlate, caption: 'Wróżba z fusów', fx: { gleam: true } },
-        { img: katowiceLanterns, caption: 'Lampiony', fx: { flicker: [[17, 55, 26], [91, 60, 20]], dust: 5 } },
+        { img: katowiceLanterns, caption: 'Lampiony', fx: { flicker: [[49, 23, 14], [80, 26, 12]], dust: 5 } }, // dwa duże lampiony
         { img: katowiceBooth, caption: 'Ciche loże', fx: { flicker: [[51, 36, 12]] } }, // lampka na stole
         { img: foodCake, alt: 'Ciasto z magicznej kawiarni', fx: { twinkle: 2 } },
         { img: katowiceMoss, caption: 'Pokątna', fx: { twinkle: 8 } },
