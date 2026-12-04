@@ -34,7 +34,7 @@ import katowiceBlueHall from '@/assets/img/katowice-blue-hall.webp';
 import katowiceSconces from '@/assets/img/katowice-sconces.webp'; // AI, 04.12
 import katowiceDoors from '@/assets/img/katowice-doors.webp'; // AI, 04.12
 import katowiceLanterns from '@/assets/img/katowice-lanterns.webp'; // AI, 04.12
-import katowiceMoss from '@/assets/img/katowice-moss-wall.webp';
+import katowiceMoss from '@/assets/img/katowice-courtyard.webp'; // AI, 04.12
 // mapy okolicy: OpenStreetMap (OpenFreeMap, styl „liberty” przekolorowany na pergamin), środek = coords lokalu
 import krakowMap from '@/assets/img/mapa/osm-krakow.webp';
 import katowiceMap from '@/assets/img/mapa/osm-katowice.webp';
