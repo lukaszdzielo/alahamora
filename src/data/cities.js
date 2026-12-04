@@ -23,7 +23,7 @@ import katowicePlate from '@/assets/img/katowice-plate.webp';
 import katowiceNook from '@/assets/img/katowice-table-nook.webp';
 import foodCake from '@/assets/img/food-cake.webp';
 import foodBeet from '@/assets/img/food-beet-dish.webp';
-import katowiceNapoje from '@/assets/img/katowice-napoje.webp'; // alahamora.pl Alaha_maj2-34 (czarownica z dymiącymi napojami), kadr 3:4
+import katowiceNapoje from '@/assets/img/katowice-drinks.webp'; // AI, 04.12
 import katowiceWege from '@/assets/img/katowice-wege.webp'; // alahamora.pl alahamora_duze-17 (ziemniak z fetą i sałatą), kadr 3:4
 
 import foodMysticat from '@/assets/img/food-mysticat.webp';
