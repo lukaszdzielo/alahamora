@@ -4,7 +4,7 @@ import { krakowRevelio } from './revelio';
 // Nowa lokalizacja = nowy obiekt tutaj – strona wygeneruje się sama.
 // Kolejność obiektów = kolejność na ekranie wyboru (najpierw Kraków).
 
-import krakowHero from '@/assets/img/gliwice-hero.webp';
+import krakowHero from '@/assets/img/krakow-hero.webp'; // AI (Gemini), 04.12
 import krakowPinkRoom from '@/assets/img/gliwice-pink-room.webp';
 import krakowForest from '@/assets/img/gliwice-forest-arch.webp';
 import krakowPinkTea from '@/assets/img/gliwice-pink-tea.webp';
