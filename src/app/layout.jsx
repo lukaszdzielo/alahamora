@@ -15,14 +15,14 @@ const cormorant = Cormorant_Garamond({
 // Metadane wspólne dla wszystkich podstron (podstrony nadpisują tytuł, opis, adres i obrazek).
 export const metadata = {
   metadataBase: new URL(`${SITE_URL}/`),
-  title: { default: 'Alahamora – magiczna kawiarnia w Krakowie i Katowicach', template: '%s | Alahamora' },
+  title: { default: `${SITE_NAME} – magiczna kawiarnia w Krakowie i Katowicach`, template: `%s | ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
   alternates: { canonical: '/' },
   openGraph: {
     ...OG_BASE,
     url: '/',
-    images: [{ url: '/og/og.jpg', width: 1200, height: 630, alt: 'Alahamora – magiczna kawiarnia w Krakowie i Katowicach' }],
+    images: [{ url: '/og/og.jpg', width: 1200, height: 630, alt: `${SITE_NAME} – magiczna kawiarnia w Krakowie i Katowicach` }],
   },
   twitter: { card: 'summary_large_image' },
   robots: SITE_INDEX ? { index: true, follow: true } : { index: false, follow: false },

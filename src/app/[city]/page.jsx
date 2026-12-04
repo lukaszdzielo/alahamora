@@ -17,7 +17,7 @@ import LampsController from '@/components/LampsController';
 import RevelioController from '@/components/RevelioController';
 import JsonLd from '@/components/JsonLd';
 import { citySchema } from '@/lib/schema';
-import { OG_BASE } from '@/lib/site';
+import { OG_BASE, SITE_NAME } from '@/lib/site';
 
 // Mówi Next.js, które strony wygenerować przy eksporcie: /katowice/ i /krakow/.
 export function generateStaticParams() {
@@ -40,12 +40,12 @@ export async function generateMetadata({ params }) {
     alternates: { canonical: path },
     openGraph: {
       ...OG_BASE,
-      title: `${title} | Alahamora`,
+      title: `${title} | ${SITE_NAME}`,
       description: data.lead,
       url: path,
       images: [{ url: data.og, width: 1200, height: 630, alt }],
     },
-    twitter: { title: `${title} | Alahamora`, description: data.lead, images: [data.og] },
+    twitter: { title: `${title} | ${SITE_NAME}`, description: data.lead, images: [data.og] },
   };
 }
 

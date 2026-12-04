@@ -1,5 +1,5 @@
-// Na GitHub Pages strona działa pod adresem /alahamora/, lokalnie pod /.
-// Workflow ustawia PAGES_BASE_PATH=/alahamora; przy `npm run dev` zmienna jest pusta.
+// Na GitHub Pages strona działa pod adresem /dormitorium/, lokalnie pod /.
+// Workflow ustawia PAGES_BASE_PATH=/dormitorium; przy `npm run dev` zmienna jest pusta.
 const basePath = process.env.PAGES_BASE_PATH || '';
 
 /** @type {import('next').NextConfig} */

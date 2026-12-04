@@ -1,12 +1,12 @@
-# Alahamora – strona (Next.js)
+# Dormitorium – strona (Next.js)
 
-Magiczna kawiarnia: ekran wyboru lokalizacji + Katowice + Gliwice.
+Koncept magicznej kawiarni (projekt do portfolio, lokale fikcyjne): ekran wyboru lokalizacji + Kraków + Katowice.
 
 ## Technologia
 
 - **Next.js 16 (App Router) + React 19**, JavaScript
 - **Eksport statyczny** (`output: 'export'`) – `npm run build` tworzy folder `out/`
-  z gotowym HTML dla `/`, `/katowice/`, `/gliwice/` (dobre SEO, zwykły hosting wystarczy)
+  z gotowym HTML dla `/`, `/krakow/`, `/katowice/` (dobre SEO, zwykły hosting wystarczy)
 - **CSS** bez bibliotek: natywne zagnieżdżanie (`&`) + zmienne; kolory przełącza `data-city`
 - Fonty przez `next/font/google` (Cinzel, Lora, Cormorant Garamond) – pobierane przy budowaniu
 
@@ -26,7 +26,7 @@ src/
   app/
     layout.jsx          ← <html>, fonty, metadane
     page.jsx            ← /  (ekran wyboru lokalizacji)
-    [city]/page.jsx     ← /katowice/, /gliwice/ (generateStaticParams)
+    [city]/page.jsx     ← /krakow/, /katowice/ (generateStaticParams)
   components/           ← Header, Hero, Footer, Logo, LocationPicker – komponenty SERWEROWE
                           WandCursor – komponent KLIENCKI ('use client')
   hooks/useWandCursor.js
@@ -39,7 +39,7 @@ public/
 
 ## Zasoby
 
-- `src/assets/img/` – zdjęcia z alahamora.pl (hero, galeria, menu: `food-*`, wnętrza `katowice-*`, `gliwice-*`)
+- `src/assets/img/` – zdjęcia (hero, galeria, menu: `food-*`, wnętrza `katowice-*`, `gliwice-*` – Kraków; do podmiany na zdjęcia Dormitorium)
   – importowane w kodzie (`import foto from '@/assets/img/…'`), Next sam doda ścieżkę dla GitHub Pages
 - `src/assets/img/mapa/` – pergamin do mapy (`pergamin.webp`, przezroczyste tło) i maska kształtu (`maska.png`)
 - `src/assets/svg/` – SVG używane w CSS (logo, różdżka, zamek)
@@ -60,12 +60,12 @@ public/
 - [x] Ekran wyboru lokalizacji + animacja „wejście w obraz” (View Transitions)
 - [x] Nagłówek, hero, pasek ogłoszenia
 - [x] Co czeka (karuzela zwierciadeł)
-- [x] Z magicznej karty (Katowice: łuki, Gliwice: lista) + chmury
+- [x] Z magicznej karty (Katowice: łuki, Kraków: lista) + chmury
 - [x] Urodziny, klasy i okazje (proporce, świece, gotyckie okna)
 - [x] Galeria (ramy z różnych metali, ściana z kafli)
 - [x] Kontakt (dane + prawdziwa mapa Google na pergaminie)
 - [x] Katowice: latarnie i świetlik (`Lamp`, `LampsController`)
 - [x] Pojawianie się elementów przy przewijaniu (`AppearController`, atrybut `data-appear`)
-- [ ] Gliwice: Revelio – ukryte rysunki pod różdżką (sowa, kapelusz, kociołek, koperta, księga…)
+- [ ] Kraków: Revelio – ukryte rysunki pod różdżką (sowa, kapelusz, kociołek, koperta, księga…)
 - [ ] Linki do pełnego menu (TODO w `cities.js`), zdjęcia zastępcze (`placeholder: true`)
 - [ ] Wersja mobilna – dopracowanie, dostępność, SEO

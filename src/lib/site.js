@@ -5,15 +5,15 @@
 // Na docelowej domenie ustaw w workflow: NEXT_PUBLIC_SITE_URL=https://twojadomena.pl
 //
 // SITE_INDEX – czy wyszukiwarki mogą indeksować stronę (meta robots + robots.txt).
-// Domyślnie NIE (lokalne buildy). Workflow GitHub Pages ustawia SITE_INDEX=1 – od 25.11
-// podgląd też jest indeksowany (decyzja Łukasza: realne wyniki Lighthouse SEO).
-// Wyłączenie: usuń SITE_INDEX z .github/workflows/deploy.yml.
+// Domyślnie NIE. Od 04.12 podgląd na GitHub Pages też jest noindex (decyzja Łukasza): Dormitorium
+// to fikcyjny lokal pod prawdziwymi adresami – nie powinien trafiać do Google; do portfolio
+// wchodzi się z linku. Włączenie: SITE_INDEX: '1' w env kroku build w .github/workflows/deploy.yml.
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://lukaszdzielo.github.io/dormitorium').replace(/\/+$/, '');
 export const SITE_INDEX = process.env.SITE_INDEX === '1';
 
-export const SITE_NAME = 'Alahamora';
+export const SITE_NAME = 'Dormitorium';
 export const SITE_DESCRIPTION =
-  'Alahamora – magiczna kawiarnia w Krakowie i Katowicach. Dymiące eliksiry, magiczne bubble tea, ruchome obrazy, przebrania czarodziejów i urodziny w zaczarowanym klimacie.';
+  'Dormitorium – magiczna kawiarnia w Krakowie i Katowicach. Dymiące eliksiry, ruchome obrazy, przebrania czarodziejów i urodziny w zaczarowanym klimacie.';
 
 // Pełny adres podstrony, np. abs('/krakow/') -> https://…/dormitorium/krakow/
 export const abs = (path = '/') => `${SITE_URL}${path.startsWith('/') ? path : `/${path}`}`;
