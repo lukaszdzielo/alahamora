@@ -1,13 +1,13 @@
 import { SITE_DESCRIPTION } from '@/lib/site';
 
 // Manifest aplikacji (ikona po dodaniu strony do ekranu głównego telefonu).
-// Ścieżki względne – działają też pod /alahamora/ na GitHub Pages.
+// Ścieżki względne – działają też pod /dormitorium/ na GitHub Pages.
 export const dynamic = 'force-static';
 
 export default function manifest() {
   return {
-    name: 'Alahamora – magiczna kawiarnia',
-    short_name: 'Alahamora',
+    name: 'Dormitorium – magiczna kawiarnia',
+    short_name: 'Dormitorium',
     description: SITE_DESCRIPTION,
     start_url: './',
     scope: './',

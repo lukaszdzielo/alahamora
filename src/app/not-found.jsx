@@ -16,7 +16,7 @@ export default function NotFound() {
     <div className="page" data-city="picker">
       <main className="picker not-found">
         <Bricks />
-        <Link href="/" className="picker__logo" aria-label="Alahamora – wybór lokalizacji">
+        <Link href="/" className="picker__logo" aria-label="Dormitorium – wybór lokalizacji">
           <Logo />
         </Link>
         <div className="not-found__text">

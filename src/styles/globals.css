@@ -177,8 +177,8 @@ a { color: inherit; }
 
   & .logo__mark {
     display: block;
-    width: 160px;
-    aspect-ratio: 1500 / 708;
+    width: 200px;
+    aspect-ratio: 2293 / 808;
     /* metaliczny połysk z jednego koloru: jaśniej u góry, ciemniej na dole */
     background: linear-gradient(
       180deg,
@@ -191,8 +191,9 @@ a { color: inherit; }
 
   & .logo__sub {
     position: absolute;
-    left: 28%; /* dalej od brody klucza */
-    top: 87%;
+    left: 50%; /* pod logo, na środku */
+    top: calc(100% + 3px);
+    transform: translateX(-50%);
     font: 600 8.5px/1 var(--font-display), serif;
     letter-spacing: .22em;
     text-transform: uppercase;
@@ -2084,7 +2085,7 @@ a { color: inherit; }
     padding-top: 24px;
 
     & .logo { color: #D8CDB4; }
-    & .logo__mark { width: min(240px, 62vw); }
+    & .logo__mark { width: min(320px, 80vw); }
   }
 
 
@@ -2337,7 +2338,7 @@ a { color: inherit; }
     opacity: .82;
 
     & .logo { color: #F4F1EA; }
-    & .logo__mark { width: 140px; }
+    & .logo__mark { width: 180px; }
   }
 
   & .footer__social {
@@ -3239,7 +3240,7 @@ html[data-entering] .notice-wrap {
     & .hero__actions .btn { padding: 12px 18px; }
   }
 
-  .logo .logo__mark { width: 128px; }
+  .logo .logo__mark { width: 160px; }
 
   .notice { padding: 16px; }
 
