@@ -18,7 +18,7 @@ import krakowTelefon from '@/assets/img/krakow-games.webp'; // AI, 04.12
 
 import katowiceHero from '@/assets/img/katowice-hero.webp'; // AI (Gemini), 04.12
 import katowicePortraits from '@/assets/img/katowice-portraits.webp'; // AI, 04.12
-import katowiceBooth from '@/assets/img/katowice-booth.webp';
+import katowiceBooth from '@/assets/img/katowice-booth.webp'; // AI, 04.12
 import katowicePlate from '@/assets/img/katowice-plate.webp';
 import katowiceNook from '@/assets/img/katowice-table-nook.webp';
 import foodCake from '@/assets/img/food-cake.webp';
@@ -225,7 +225,7 @@ export const cities = {
         { img: katowicePortraits, alt: 'Obrazy w złotych ramach', fx: { dust: 5 } },
         { img: katowicePlate, caption: 'Stara zastawa', fx: { gleam: true } },
         { img: katowiceLanterns, caption: 'Lampiony', fx: { flicker: [[17, 55, 26], [91, 60, 20]], dust: 5 } },
-        { img: katowiceBooth, caption: 'Ciche loże', fx: { flicker: [[78, 30, 16]] } },
+        { img: katowiceBooth, caption: 'Ciche loże', fx: { flicker: [[51, 36, 12]] } }, // lampka na stole
         { img: foodCake, alt: 'Ciasto z magicznej kawiarni', fx: { twinkle: 2 } },
         { img: katowiceMoss, caption: 'Pokątna', fx: { twinkle: 8 } },
         { img: katowiceNook, caption: 'Piwnica alchemika', fx: { twinkle: 12 } },
