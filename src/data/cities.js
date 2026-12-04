@@ -5,7 +5,7 @@ import { krakowRevelio } from './revelio';
 // Kolejność obiektów = kolejność na ekranie wyboru (najpierw Kraków).
 
 import krakowHero from '@/assets/img/krakow-hero.webp'; // AI (Gemini), 04.12
-import krakowPinkRoom from '@/assets/img/gliwice-pink-room.webp';
+import krakowPinkRoom from '@/assets/img/krakow-pink-room.webp'; // AI, 04.12
 import krakowForest from '@/assets/img/gliwice-forest-arch.webp';
 import krakowPinkTea from '@/assets/img/gliwice-pink-tea.webp';
 import krakowCamera from '@/assets/img/gliwice-camera.webp';
