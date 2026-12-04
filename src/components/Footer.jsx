@@ -32,7 +32,7 @@ export default function Footer({ reviews }) {
         <div className="footer__castle" data-lazy="" />
       </div>
       <div className="wrap footer__top">
-        <a href="#" className="footer__logo" aria-label="Alahamora – strona główna">
+        <a href="#" className="footer__logo" aria-label="Dormitorium – strona główna">
           <Logo />
         </a>
         <ul className="footer__social">
@@ -58,13 +58,13 @@ export default function Footer({ reviews }) {
       </div>
       <div className="wrap footer__bottom">
         <p className="footer__legal">
-          <span>© {new Date().getFullYear()} Alahamora. Wszelkie prawa zastrzeżone.</span>
+          <span>© {new Date().getFullYear()} Dormitorium. Wszelkie prawa zastrzeżone.</span>
           {/* strony jeszcze nie istnieją – link nieaktywny (kursor „zakaz”) */}
           <a aria-disabled="true" title="Wkrótce">Polityka prywatności</a>
           <a aria-disabled="true" title="Wkrótce">Regulamin</a>
         </p>
         <p>
-          Realizacja:{' '}
+          Projekt:{' '}
           <a className="footer__credit" href="https://lukaszdzielo.github.io/" target="_blank" rel="noopener">
             Lukasz Dzielo
           </a>

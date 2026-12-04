@@ -62,17 +62,17 @@ export default function LocationPicker({ cities }) {
         </ul>
       </main>
 
-      {/* mała stopka (socket) – osobno pod częścią główną, zawsze na dole: prawa zastrzeżone, realizacja */}
+      {/* mała stopka (socket) – osobno pod częścią główną, zawsze na dole: prawa zastrzeżone, autor projektu */}
       <footer className="picker__footer">
-        {/* ten sam układ co dół stopki na stronach miast: kontener treści, linia, legal po lewej, realizacja po prawej */}
+        {/* ten sam układ co dół stopki na stronach miast: kontener treści, linia, legal po lewej, autor projektu po prawej */}
         <div className="picker__footer-inner">
           {/* bez Polityki prywatności i Regulaminu – są w stopce stron miast; ekran wyboru nie zbiera danych.
               Gdy dojdą cookies/analityka, wrócić tu z linkiem do polityki (decyzja Łukasza 25.11) */}
           <p className="picker__legal">
-            <span>© {new Date().getFullYear()} Alahamora. Wszelkie prawa zastrzeżone.</span>
+            <span>© {new Date().getFullYear()} Dormitorium. Wszelkie prawa zastrzeżone.</span>
           </p>
           <p>
-            Realizacja:{' '}
+            Projekt:{' '}
             <a className="picker__credit" href="https://lukaszdzielo.github.io/" target="_blank" rel="noopener">
               Lukasz Dzielo
             </a>
