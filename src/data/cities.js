@@ -27,7 +27,7 @@ import katowiceNapoje from '@/assets/img/katowice-drinks.webp'; // AI, 04.12
 import katowiceWege from '@/assets/img/katowice-veggie.webp'; // AI, 04.12
 
 import foodOwl from '@/assets/img/food-owl-dessert.webp'; // AI, 04.12
-import foodBagel from '@/assets/img/food-rainbow-bagel.webp';
+import foodBagel from '@/assets/img/food-rainbow-bagel.webp'; // AI, 04.12
 import krakowPotions from '@/assets/img/krakow-potions.webp'; // AI, 04.12
 import krakowFace from '@/assets/img/krakow-stone-face.webp'; // AI, 04.12
 import katowiceBlueHall from '@/assets/img/katowice-blue-hall.webp';
