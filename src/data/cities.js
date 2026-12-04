@@ -19,7 +19,7 @@ import krakowTelefon from '@/assets/img/krakow-games.webp'; // AI, 04.12
 import katowiceHero from '@/assets/img/katowice-hero.webp'; // AI (Gemini), 04.12
 import katowicePortraits from '@/assets/img/katowice-portraits.webp'; // AI, 04.12
 import katowiceBooth from '@/assets/img/katowice-booth.webp'; // AI, 04.12
-import katowicePlate from '@/assets/img/katowice-plate.webp';
+import katowicePlate from '@/assets/img/katowice-flower-tea.webp'; // AI, 04.12
 import katowiceNook from '@/assets/img/katowice-table-nook.webp';
 import foodCake from '@/assets/img/food-cake.webp';
 import foodBeet from '@/assets/img/food-beet-dish.webp';
