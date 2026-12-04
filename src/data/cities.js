@@ -7,7 +7,7 @@ import { krakowRevelio } from './revelio';
 import krakowHero from '@/assets/img/krakow-hero.webp'; // AI (Gemini), 04.12
 import krakowPinkRoom from '@/assets/img/krakow-pink-room.webp'; // AI, 04.12
 import krakowForest from '@/assets/img/krakow-green-vault.webp'; // AI, 04.12
-import krakowPinkTea from '@/assets/img/gliwice-pink-tea.webp';
+import krakowPinkTea from '@/assets/img/krakow-pink-tea.webp'; // AI, 04.12
 import krakowCamera from '@/assets/img/krakow-camera.webp'; // AI, 04.12
 import krakowBall from '@/assets/img/krakow-crystal-ball.webp'; // AI, 04.12
 import krakowTeapot from '@/assets/img/krakow-teapot.webp'; // AI, 04.12
