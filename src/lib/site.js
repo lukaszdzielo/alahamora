@@ -13,9 +13,9 @@ export const SITE_INDEX = process.env.SITE_INDEX === '1';
 
 export const SITE_NAME = 'Alahamora';
 export const SITE_DESCRIPTION =
-  'Alahamora – magiczna kawiarnia w Gliwicach i Katowicach. Dymiące eliksiry, magiczne bubble tea, ruchome obrazy, przebrania czarodziejów i urodziny w zaczarowanym klimacie.';
+  'Alahamora – magiczna kawiarnia w Krakowie i Katowicach. Dymiące eliksiry, magiczne bubble tea, ruchome obrazy, przebrania czarodziejów i urodziny w zaczarowanym klimacie.';
 
-// Pełny adres podstrony, np. abs('/gliwice/') -> https://…/dormitorium/gliwice/
+// Pełny adres podstrony, np. abs('/krakow/') -> https://…/dormitorium/krakow/
 export const abs = (path = '/') => `${SITE_URL}${path.startsWith('/') ? path : `/${path}`}`;
 
 // Wspólne pola Open Graph. Next nie łączy obiektu openGraph z layoutu z tym z podstrony

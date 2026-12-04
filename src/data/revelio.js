@@ -1,4 +1,4 @@
-// Revelio (tylko Gliwice): rysunki Łukasza i notatki atramentem, które odsłania światło różdżki.
+// Revelio (tylko Kraków): rysunki Łukasza i notatki atramentem, które odsłania światło różdżki.
 // Na desktopie są ledwo widoczne (ok. 8%) i rozjaśniają się pod kursorem; na telefonach
 // i tabletach (bez kursora) widać je od razu.
 //
@@ -16,7 +16,7 @@
 // (Można też włączyć tylko w przeglądarce: dopisz do adresu ?revelio=test)
 export const REVELIO_TEST = false;
 
-export const gliwiceRevelio = {
+export const krakowRevelio = {
   // koperta z pieczęcią przypięta do nagłówka hero (renderuje ją Hero); położenie, wielkość i obrót
   // na różnych szerokościach – CSS .rv--koperta (desktop obok nagłówka, tablet/telefon nad nim, po prawej)
   heroTitle: { draw: 'koperta', w: 400, rotate: -4, eager: true }, // w hero – rysunek pobierany od razu

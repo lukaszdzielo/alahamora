@@ -6,7 +6,7 @@ import { organizationSchema } from '@/lib/schema';
 
 // Strona główna dziedziczy tytuł, opis i obrazek OG z layoutu (title.default).
 export const metadata = {
-  title: { absolute: 'Alahamora – magiczna kawiarnia w Gliwicach i Katowicach' },
+  title: { absolute: 'Alahamora – magiczna kawiarnia w Krakowie i Katowicach' },
 };
 
 // Komponent serwerowy: renderuje się do HTML przy `npm run build`.

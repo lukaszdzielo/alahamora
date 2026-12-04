@@ -6,7 +6,7 @@ import SectionHead from './SectionHead';
 
 // „Z magicznej karty” – dwa układy z danych:
 // 'arches' (Katowice): cztery łuki ze zdjęciami potraw,
-// 'list'   (Gliwice):  duże zdjęcie + lista z okrągłymi miniaturami.
+// 'list'   (Kraków):  duże zdjęcie + lista z okrągłymi miniaturami.
 export default function Menu({ menu, lamps, rv }) {
   const button = (
     <a className="btn" {...(menu.menuUrl && menu.menuUrl !== '#' ? { href: menu.menuUrl } : { 'aria-disabled': 'true', title: 'Wkrótce' })}>

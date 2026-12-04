@@ -19,7 +19,7 @@ import JsonLd from '@/components/JsonLd';
 import { citySchema } from '@/lib/schema';
 import { OG_BASE } from '@/lib/site';
 
-// Mówi Next.js, które strony wygenerować przy eksporcie: /katowice/ i /gliwice/.
+// Mówi Next.js, które strony wygenerować przy eksporcie: /katowice/ i /krakow/.
 export function generateStaticParams() {
   return citySlugs.map((city) => ({ city }));
 }
@@ -78,7 +78,7 @@ export default async function CityPage({ params }) {
       <BackToTop />
       <AppearController />
       {data.effects.lamps && <LampsController />}
-      {/* Revelio: w Gliwicach rysunki i notatki, w obu miastach zamek w stopce */}
+      {/* Revelio: w Krakowie rysunki i notatki, w obu miastach zamek w stopce */}
       <RevelioController />
       <WandCursor />
     </div>

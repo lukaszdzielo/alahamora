@@ -1,20 +1,20 @@
-import { gliwiceRevelio } from './revelio';
+import { krakowRevelio } from './revelio';
 
 // Dane lokali. Każde miasto to ten sam widok (CityPage) z innym zestawem danych.
 // Nowa lokalizacja = nowy obiekt tutaj – strona wygeneruje się sama.
-// Kolejność obiektów = kolejność na ekranie wyboru (najpierw Gliwice).
+// Kolejność obiektów = kolejność na ekranie wyboru (najpierw Kraków).
 
-import gliwiceHero from '@/assets/img/gliwice-hero.webp';
-import gliwicePinkRoom from '@/assets/img/gliwice-pink-room.webp';
-import gliwiceForest from '@/assets/img/gliwice-forest-arch.webp';
-import gliwicePinkTea from '@/assets/img/gliwice-pink-tea.webp';
-import gliwiceCamera from '@/assets/img/gliwice-camera.webp';
-import gliwiceBall from '@/assets/img/gliwice-crystal-ball.webp';
-import gliwiceTeapot from '@/assets/img/gliwice-teapot.webp';
-import gliwicePortraits from '@/assets/img/gliwice-portraits.webp';
-import gliwicePlates from '@/assets/img/gliwice-brass-plates.webp';
-import gliwiceKlub from '@/assets/img/gliwice-klub-dzieciecy.webp'; // galeria alahamora.pl (DSA_7731), kadr pionowy
-import gliwiceTelefon from '@/assets/img/gliwice-telefon.webp'; // zdjęcie z galerii alahamora.pl (DSA_7907), kadr pionowy
+import krakowHero from '@/assets/img/gliwice-hero.webp';
+import krakowPinkRoom from '@/assets/img/gliwice-pink-room.webp';
+import krakowForest from '@/assets/img/gliwice-forest-arch.webp';
+import krakowPinkTea from '@/assets/img/gliwice-pink-tea.webp';
+import krakowCamera from '@/assets/img/gliwice-camera.webp';
+import krakowBall from '@/assets/img/gliwice-crystal-ball.webp';
+import krakowTeapot from '@/assets/img/gliwice-teapot.webp';
+import krakowPortraits from '@/assets/img/gliwice-portraits.webp';
+import krakowPlates from '@/assets/img/gliwice-brass-plates.webp';
+import krakowKlub from '@/assets/img/gliwice-klub-dzieciecy.webp'; // galeria alahamora.pl (DSA_7731), kadr pionowy
+import krakowTelefon from '@/assets/img/gliwice-telefon.webp'; // zdjęcie z galerii alahamora.pl (DSA_7907), kadr pionowy
 
 import katowiceHero from '@/assets/img/katowice-hero.webp';
 import katowicePortraits from '@/assets/img/katowice-moving-portraits.webp';
@@ -28,39 +28,39 @@ import katowiceWege from '@/assets/img/katowice-wege.webp'; // alahamora.pl alah
 
 import foodMysticat from '@/assets/img/food-mysticat.webp';
 import foodBagel from '@/assets/img/food-rainbow-bagel.webp';
-import gliwicePotions from '@/assets/img/gliwice-potions.webp';
-import gliwiceFace from '@/assets/img/gliwice-stone-face.webp';
+import krakowPotions from '@/assets/img/gliwice-potions.webp';
+import krakowFace from '@/assets/img/gliwice-stone-face.webp';
 import katowiceBlueHall from '@/assets/img/katowice-blue-hall.webp';
 import katowiceSconces from '@/assets/img/katowice-sconces.webp';
 import katowiceDoors from '@/assets/img/katowice-doors.webp';
 import katowiceLanterns from '@/assets/img/katowice-lanterns.webp';
 import katowiceMoss from '@/assets/img/katowice-moss-wall.webp';
 // mapy okolicy: OpenStreetMap (OpenFreeMap, styl „liberty” przekolorowany na pergamin), środek = coords lokalu
-import gliwiceMap from '@/assets/img/mapa/osm-gliwice.webp';
+import krakowMap from '@/assets/img/mapa/osm-gliwice.webp';
 import katowiceMap from '@/assets/img/mapa/osm-katowice.webp';
 
 // gallery.items[].fx = drobne efekty na zdjęciu (opis w components/GalleryFx.jsx)
 // `placeholder: true` = zdjęcie zastępcze (brak zdjęcia tej atrakcji) – do podmiany.
 
 export const cities = {
-  gliwice: {
-    slug: 'gliwice',
-    name: 'Gliwice',
-    inCity: 'w Gliwicach', // do tytułu strony (SEO)
+  krakow: {
+    slug: 'krakow',
+    name: 'Kraków',
+    inCity: 'w Krakowie', // do tytułu strony (SEO)
     themeColor: '#0F2621',
-    og: '/og/gliwice.jpg', // obrazek do udostępnień 1200×630 (public/og)
-    theme: 'gliwice', // zieleń + srebro
+    og: '/og/krakow.jpg', // obrazek do udostępnień 1200×630 (public/og)
+    theme: 'krakow', // zieleń + srebro
     nav: ['Menu', 'Gildia', 'Oferta', 'Galeria', 'Blog', 'Kontakt'],
-    h1: { before: 'Gildia Czarodziejów w ', em: 'Gliwicach' },
+    h1: { before: 'Gildia Czarodziejów w ', em: 'Krakowie' },
     lead:
       'Sto metrów niezwykłej atmosfery: antyki, magiczne przebrania i najbardziej różowy pokój. Wpadnij na dymiący eliksir, lody spaghetti albo obiad.',
     hero: {
-      src: gliwiceHero,
+      src: krakowHero,
       alt: 'Zielony salon z antycznymi fotelami',
       position: '60% 45%',
     },
-    address: 'ul. Zwycięstwa 34/U1, Gliwice',
-    addressShort: 'ul. Zwycięstwa 34/U1',
+    address: 'ul. Józefa 18, Kraków',
+    addressShort: 'ul. Józefa 18',
     phone: '+48 572 583 102',
     email: 'gliwice@alahamora.pl',
     hours: 'Codziennie 12:00–21:00',
@@ -78,29 +78,29 @@ export const cities = {
       title: 'Co czeka w Gildii',
       lead: 'Wnętrze nasycone historiami, antykami i magią. Do świata czarów przeniesiesz się tu bez względu na wiek.',
       items: [
-        { img: gliwicePinkRoom, title: 'Najbardziej różowy pokój', text: 'Pastelowe barwy, porcelana i kwiaty pod sufitem. Zachwyci każdego miłośnika różu.' },
-        { img: gliwiceForest, title: '100 metrów niezwykłej atmosfery', text: 'Każdy detal tworzy zaczarowany klimat, od zielonych sklepień po złocone fotele.' },
-        { img: gliwicePinkTea, title: 'Magiczne przebrania', text: 'Wybierz strój i poczuj się jak prawdziwy czarodziej w zaczarowanym świecie.' },
-        { img: gliwiceKlub, title: 'Kameralny klub dziecięcy', text: 'Przestrzeń tylko dla najmłodszych czarodziejów, pełna zabawy i przygód.' },
-        { img: gliwiceTelefon, title: 'Gry i książki', text: 'Regał z grami i książkami zadowoli niejednego czarodzieja. Tu nie da się nudzić.' },
-        { img: gliwiceCamera, title: 'Miejsca do zdjęć', text: 'Każdy zakątek jest gotowy, by uwiecznić magiczne chwile.' },
-        { img: gliwiceBall, title: 'Myślodsiewnia i papier marzeń', text: 'Zostaw to, o czym chcesz zapomnieć, i zasiej nowe marzenia.' },
-        { img: gliwiceTeapot, title: 'Pokój pełen antyków', text: 'Mosiądz, porcelana i przedmioty z historią na każdej półce.' },
+        { img: krakowPinkRoom, title: 'Najbardziej różowy pokój', text: 'Pastelowe barwy, porcelana i kwiaty pod sufitem. Zachwyci każdego miłośnika różu.' },
+        { img: krakowForest, title: '100 metrów niezwykłej atmosfery', text: 'Każdy detal tworzy zaczarowany klimat, od zielonych sklepień po złocone fotele.' },
+        { img: krakowPinkTea, title: 'Magiczne przebrania', text: 'Wybierz strój i poczuj się jak prawdziwy czarodziej w zaczarowanym świecie.' },
+        { img: krakowKlub, title: 'Kameralny klub dziecięcy', text: 'Przestrzeń tylko dla najmłodszych czarodziejów, pełna zabawy i przygód.' },
+        { img: krakowTelefon, title: 'Gry i książki', text: 'Regał z grami i książkami zadowoli niejednego czarodzieja. Tu nie da się nudzić.' },
+        { img: krakowCamera, title: 'Miejsca do zdjęć', text: 'Każdy zakątek jest gotowy, by uwiecznić magiczne chwile.' },
+        { img: krakowBall, title: 'Myślodsiewnia i papier marzeń', text: 'Zostaw to, o czym chcesz zapomnieć, i zasiej nowe marzenia.' },
+        { img: krakowTeapot, title: 'Pokój pełen antyków', text: 'Mosiądz, porcelana i przedmioty z historią na każdej półce.' },
       ],
     },
     menu: {
-      layout: 'list', // Gliwice: zdjęcie + lista; Katowice: łuki
+      layout: 'list', // Kraków: zdjęcie + lista; Katowice: łuki
       title: 'Dania, których nie ma nigdzie indziej',
       lead: 'Dymiące eliksiry, lody spaghetti, kultowy MystiCat i pyszne obiady.',
-      image: gliwicePotions,
+      image: krakowPotions,
       imageAlt: 'Kolorowe eliksiry',
       items: [
-        { img: gliwicePotions, title: 'Dymiące eliksiry', text: 'Napoje, które parują, mienią się i zmieniają kolor.' },
+        { img: krakowPotions, title: 'Dymiące eliksiry', text: 'Napoje, które parują, mienią się i zmieniają kolor.' },
         { icon: 'ice', title: 'Lody spaghetti', text: 'Deser, który wygląda jak obiad. Spróbuj go odróżnić.' },
         { img: foodMysticat, title: 'MystiCat', text: 'Kultowy deser w kształcie kota na kolorowej posypce.' },
         { img: foodBeet, title: 'Dania obiadowe', text: 'Pyszne dania na ciepło, gdy magia wzbudzi apetyt.' },
       ],
-      menuUrl: '#', // TODO: link do pełnego menu Gliwic
+      menuUrl: '#', // TODO: link do pełnego menu Krakowa
     },
     offers: {
       title: 'Urodziny, klasy i rodzinne okazje',
@@ -115,39 +115,39 @@ export const cities = {
     gallery: {
       title: 'Zajrzyj do Gildii',
       lead: 'Zielone salony, mosiężne talerze na kaflach i kamienna twarz w gąszczu.',
-      url: null, // galeria Gliwic – link na razie nieaktywny
+      url: null, // galeria Krakowa – link na razie nieaktywny
       // ramy: kolejno dla 12 miejsc na ścianie (patrz Gallery.jsx)
       frames: ['silver-orn', 'black', 'gothic-gold', 'oval-wood', 'wood', 'arch-silver', 'black-orn-gold', 'oval-gold', 'gothic-black', 'gold', 'wood-orn', 'bronze'],
       items: [
-        { img: gliwicePortraits, caption: 'Galeria portretów', fx: { flicker: [[34, 40, 9], [50, 12, 12]] } },
-        { img: gliwicePlates, caption: 'Mosiężne talerze', fx: { twinkle: 4, gleam: true } },
-        { img: gliwiceFace, caption: 'Kamienna twarz', fx: { dust: 2, flicker: [[9, 45, 12], [80, 47, 12]] } },
-        { img: gliwiceBall, alt: 'Kryształowa kula', fx: { twinkle: 5 } },
-        { img: gliwiceTeapot, caption: 'Antyki', fx: { gleam: true } },
-        { img: gliwicePotions, caption: 'Eliksiry', fx: { hue: true, dust: 9 } },
-        { img: gliwiceForest, caption: 'Zielone sklepienie', fx: { twinkle: 6 } },
-        { img: gliwicePinkTea, alt: 'Herbata w różowej porcelanie', fx: { gleam: true } },
-        { img: gliwiceCamera, caption: 'Kącik do zdjęć', fx: { flash: true } },
-        { img: gliwicePinkRoom, caption: 'Różowy pokój', fx: { twinkle: 3 } },
-        { img: gliwiceHero, caption: 'Zielony salon', fx: { dust: 4 } },
+        { img: krakowPortraits, caption: 'Galeria portretów', fx: { flicker: [[34, 40, 9], [50, 12, 12]] } },
+        { img: krakowPlates, caption: 'Mosiężne talerze', fx: { twinkle: 4, gleam: true } },
+        { img: krakowFace, caption: 'Kamienna twarz', fx: { dust: 2, flicker: [[9, 45, 12], [80, 47, 12]] } },
+        { img: krakowBall, alt: 'Kryształowa kula', fx: { twinkle: 5 } },
+        { img: krakowTeapot, caption: 'Antyki', fx: { gleam: true } },
+        { img: krakowPotions, caption: 'Eliksiry', fx: { hue: true, dust: 9 } },
+        { img: krakowForest, caption: 'Zielone sklepienie', fx: { twinkle: 6 } },
+        { img: krakowPinkTea, alt: 'Herbata w różowej porcelanie', fx: { gleam: true } },
+        { img: krakowCamera, caption: 'Kącik do zdjęć', fx: { flash: true } },
+        { img: krakowPinkRoom, caption: 'Różowy pokój', fx: { twinkle: 3 } },
+        { img: krakowHero, caption: 'Zielony salon', fx: { dust: 4 } },
         { img: foodMysticat, caption: 'MystiCat', fx: { twinkle: 7 } },
       ],
     },
     contact: {
-      title: 'Odwiedź Gildię w Gliwicach',
+      title: 'Odwiedź Gildię w Krakowie',
       lead: 'Bez wejściówek i bez planowania. Drzwi Gildii są otwarte codziennie od południa.',
       hoursLong: 'Poniedziałek–niedziela, 12:00–21:00',
-      mapQuery: 'Alahamora, Zwycięstwa 34, 44-100 Gliwice',
+      mapQuery: 'ul. Józefa 18, Kraków',
       coords: [50.2967827, 18.6714271], // punkt lokalu z Google Maps – środek mapy i miejsce pieczęci
-      mapImg: gliwiceMap, // statyczna mapa OSM 1200×1200 (środek = coords)
-      seal: 'red', // kolor pieczęci na mapie: 'red' | 'green' (kolory Gliwic) | 'navy' (kolory Katowic)
-      mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Alahamora+Zwyci%C4%99stwa+34+Gliwice',
+      mapImg: krakowMap, // statyczna mapa OSM 1200×1200 (środek = coords)
+      seal: 'red', // kolor pieczęci na mapie: 'red' | 'green' (kolory Krakowa) | 'navy' (kolory Katowic)
+      mapsUrl: 'https://www.google.com/maps/search/?api=1&query=ul.+J%C3%B3zefa+18+Krak%C3%B3w',
       // link z ich stopki (ikona „G”) – okno „Napisz opinię” wizytówki Google
       reviews: { href: 'https://g.page/r/CZEjM5J9BPUeEBM/review', label: 'Oceń nas w Google' },
       other: { slug: 'katowice', img: katowicePortraits, title: 'Zajrzyj też do Katowic', text: 'Magiczna kawiarnia przy Mariackiej Tylnej: bubble tea i ruchome obrazy.' },
     },
     effects: { lamps: false, revelio: true },
-    revelio: gliwiceRevelio, // ukryte rysunki pod różdżką (src/data/revelio.js)
+    revelio: krakowRevelio, // ukryte rysunki pod różdżką (src/data/revelio.js)
   },
 
   katowice: {
@@ -246,7 +246,7 @@ export const cities = {
       mapsUrl: 'https://maps.app.goo.gl/dj2uHzEp8ATLQQyW8',
       // w ich stopce Katowic ikona „G” prowadzi do wizytówki w Google Maps (tam są opinie)
       reviews: { href: 'https://maps.app.goo.gl/dj2uHzEp8ATLQQyW8', label: 'Opinie w Google' },
-      other: { slug: 'gliwice', img: gliwiceHero, title: 'Zajrzyj też do Gliwic', text: 'Gildia Czarodziejów: zielone salony, klub dziecięcy i lody spaghetti.' },
+      other: { slug: 'krakow', img: krakowHero, title: 'Zajrzyj też do Krakowa', text: 'Gildia Czarodziejów: zielone salony, klub dziecięcy i lody spaghetti.' },
     },
     effects: { lamps: true, revelio: false },
   },

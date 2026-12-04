@@ -5,7 +5,7 @@ const basePath = process.env.PAGES_BASE_PATH || '';
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   // Eksport statyczny: `npm run build` tworzy folder `out/` z gotowym HTML
-  // dla każdego widoku (/, /katowice/, /gliwice/).
+  // dla każdego widoku (/, /katowice/, /krakow/).
   output: 'export',
   trailingSlash: true,
   basePath,

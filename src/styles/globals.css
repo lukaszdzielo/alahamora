@@ -36,7 +36,7 @@
   --engrave: #2A1E0B;
 }
 
-[data-city='gliwice'] {
+[data-city='krakow'] {
   --bg: #0F2621;
   --bg-rgb: 15 38 33;
   --surface: #1F3D36;
@@ -1311,7 +1311,7 @@ a { color: inherit; }
 }
 
 [data-city='katowice'] .banner { --banner: #1F2A55; }
-[data-city='gliwice'] .banner { --banner: #174438; }
+[data-city='krakow'] .banner { --banner: #174438; }
 
 @media (max-width: 980px) {
   .banners {
@@ -2068,7 +2068,7 @@ a { color: inherit; }
   background:
     radial-gradient(60% 45% at 50% -5%, rgb(255 236 200 / .10), transparent 70%),
     radial-gradient(130% 100% at 50% 50%, transparent 55%, rgb(0 0 0 / .55) 100%),
-    linear-gradient(90deg, #173B31 0%, #183A32 28%, #1A2E3A 50%, #1A2742 72%, #1B2440 100%); /* zieleń (Gliwice) → granat (Katowice) */
+    linear-gradient(90deg, #173B31 0%, #183A32 28%, #1A2E3A 50%, #1A2742 72%, #1B2440 100%); /* zieleń (Kraków) → granat (Katowice) */
 
   & > *:not(.bricks) { position: relative; }
 
@@ -2627,7 +2627,7 @@ html[data-entering] .notice-wrap {
 }
 
 
-/* ---------- Revelio (Gliwice): ukryte rysunki pod światłem różdżki ---------- */
+/* ---------- Revelio (Kraków): ukryte rysunki pod światłem różdżki ---------- */
 .rv-layer {
   position: absolute;
   inset: 0;
@@ -3276,7 +3276,7 @@ html[data-entering] .notice-wrap {
   .contact .contact__grid { gap: 40px; }
 }
 
-/* Menu Gliwic na tablecie: zamiast zdjęcia 4:5 na całą szerokość (przytłaczało) –
+/* Menu Krakowa na tablecie: zamiast zdjęcia 4:5 na całą szerokość (przytłaczało) –
    układ 2/5 + 3/5: zdjęcie po lewej, nagłówek i lista po prawej */
 @media (min-width: 641px) and (max-width: 991px) {
   .menu .menu__grid {

@@ -36,7 +36,7 @@ export default function Hero({ city }) {
       ))}
 
       <div className="wrap hero__content">
-        {/* nagłówek w ramce – koperta Revelio (Gliwice) przypięta do niego, żeby na każdej
+        {/* nagłówek w ramce – koperta Revelio (Kraków) przypięta do niego, żeby na każdej
             szerokości stała obok / nad nagłówkiem, a nie na tekście */}
         <div className="hero__title">
           {city.revelio?.heroTitle && <RevealItem item={city.revelio.heroTitle} className="rv--koperta" />}

@@ -2,7 +2,7 @@
 //
 // Warianty kolorów (cities.js → contact.seal):
 //   'red'   – czerwony lak (obecnie w obu miastach)
-//   'green' – zielony lak ze srebrnym obrzeżem (kolory Gliwic)
+//   'green' – zielony lak ze srebrnym obrzeżem (kolory Krakowa)
 //   'navy'  – granatowy lak ze złotym obrzeżem (kolory Katowic)
 // (Złoty lak odpadł – świecąca dziurka zlewała się z nim.)
 

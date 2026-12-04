@@ -33,7 +33,7 @@ export default function LocationPicker({ cities }) {
       <main className="picker__main">
         <h1 className="picker__logo">
           <Logo />
-          <span className="sr-only"> – magiczna kawiarnia w Gliwicach i Katowicach</span>
+          <span className="sr-only"> – magiczna kawiarnia w Krakowie i Katowicach</span>
         </h1>
 
         <ul className="picker__doors" aria-label="Wybierz lokalizację">
