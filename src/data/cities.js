@@ -26,7 +26,7 @@ import foodBeet from '@/assets/img/food-dinner.webp'; // AI, 04.12
 import katowiceNapoje from '@/assets/img/katowice-drinks.webp'; // AI, 04.12
 import katowiceWege from '@/assets/img/katowice-veggie.webp'; // AI, 04.12
 
-import foodMysticat from '@/assets/img/food-mysticat.webp';
+import foodOwl from '@/assets/img/food-owl-dessert.webp'; // AI, 04.12
 import foodBagel from '@/assets/img/food-rainbow-bagel.webp';
 import krakowPotions from '@/assets/img/krakow-potions.webp'; // AI, 04.12
 import krakowFace from '@/assets/img/krakow-stone-face.webp'; // AI, 04.12
@@ -96,7 +96,7 @@ export const cities = {
       items: [
         { img: krakowPotions, title: 'Eliksir Wielosokowy', text: 'Napoje, które parują, mienią się i zmieniają kolor w trakcie picia.' },
         { icon: 'ice', title: 'Lody w kociołku', text: 'Gałki lodów w miniaturowym kociołku, otulone mgłą.' },
-        { img: foodMysticat, title: 'Sowa Pocztowa', text: 'Deser w kształcie sowy na kolorowej posypce.' },
+        { img: foodOwl, title: 'Sowa Pocztowa', text: 'Deser w kształcie sowy na kolorowej posypce.' },
         { img: foodBeet, title: 'Uczta powitalna', text: 'Domowe dania na ciepło, gdy magia wzbudzi apetyt.' },
       ],
       menuUrl: '#', // TODO: link do pełnego menu Krakowa
@@ -129,7 +129,7 @@ export const cities = {
         { img: krakowCamera, caption: 'Kącik do zdjęć', fx: { flash: true } },
         { img: krakowPinkRoom, caption: 'Pokój Amortencji', fx: { twinkle: 3 } },
         { img: krakowHero, caption: 'Pokój wspólny', fx: { dust: 4 } },
-        { img: foodMysticat, caption: 'Sowa Pocztowa', fx: { twinkle: 7 } },
+        { img: foodOwl, caption: 'Sowa Pocztowa', fx: { twinkle: 7 } },
       ],
     },
     contact: {
@@ -196,7 +196,7 @@ export const cities = {
       title: 'Z magicznej karty',
       lead: 'Tęczowe bajgle, kremy robione od podstaw i eliksiry z magicznych ziół.',
       items: [
-        { img: foodMysticat, title: 'Sowa Pocztowa', text: 'Deser w kształcie sowy na kolorowej posypce.' },
+        { img: foodOwl, title: 'Sowa Pocztowa', text: 'Deser w kształcie sowy na kolorowej posypce.' },
         { img: foodBagel, title: 'Tęczowe bajgle', text: 'Wypiekane przez naszych alchemików, na słodko i na słono.' },
         { img: foodCake, title: 'Ciasta z kolorowym kremem', text: 'Kremy robione od podstaw, z odrobiną sekretnej magii.' },
         { img: foodBeet, title: 'Obiad bez mięsa', text: 'Sezonowe dania wegetariańskie, które zaskakują smakiem.' },
@@ -230,7 +230,7 @@ export const cities = {
         { img: katowiceMoss, caption: 'Pokątna', fx: { twinkle: 8 } },
         { img: katowiceNook, caption: 'Piwnica alchemika', fx: { twinkle: 12 } },
         { img: katowiceHero, caption: 'Granatowy salon', fx: { dust: 3 } },
-        { img: foodMysticat, caption: 'Sowa Pocztowa', fx: { twinkle: 7 } },
+        { img: foodOwl, caption: 'Sowa Pocztowa', fx: { twinkle: 7 } },
       ],
     },
     contact: {
