@@ -199,7 +199,7 @@ export const cities = {
         { img: foodMysticat, title: 'Sowa Pocztowa', text: 'Deser w kształcie sowy na kolorowej posypce.' },
         { img: foodBagel, title: 'Tęczowe bajgle', text: 'Wypiekane przez naszych alchemików, na słodko i na słono.' },
         { img: foodCake, title: 'Ciasta z kolorowym kremem', text: 'Kremy robione od podstaw, z odrobiną sekretnej magii.' },
-        { img: foodBeet, title: 'Uczta skrzatów', text: 'Sezonowe dania wegetariańskie, które zaskakują smakiem.' },
+        { img: foodBeet, title: 'Obiad bez mięsa', text: 'Sezonowe dania wegetariańskie, które zaskakują smakiem.' },
       ],
       menuUrl: '#', // TODO: link do pełnego menu Katowic
     },
