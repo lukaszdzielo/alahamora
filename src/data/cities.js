@@ -12,7 +12,7 @@ import krakowCamera from '@/assets/img/krakow-camera.webp'; // AI, 04.12
 import krakowBall from '@/assets/img/krakow-crystal-ball.webp'; // AI, 04.12
 import krakowTeapot from '@/assets/img/krakow-teapot.webp'; // AI, 04.12
 import krakowPortraits from '@/assets/img/krakow-portraits.webp'; // AI, 04.12
-import krakowPlates from '@/assets/img/gliwice-brass-plates.webp';
+import krakowPlates from '@/assets/img/krakow-brass-plates.webp'; // AI, 04.12
 import krakowKlub from '@/assets/img/krakow-kids-corner.webp'; // AI, 04.12
 import krakowTelefon from '@/assets/img/krakow-games.webp'; // AI, 04.12
 
