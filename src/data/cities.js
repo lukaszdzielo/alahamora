@@ -13,7 +13,7 @@ import krakowBall from '@/assets/img/gliwice-crystal-ball.webp';
 import krakowTeapot from '@/assets/img/gliwice-teapot.webp';
 import krakowPortraits from '@/assets/img/gliwice-portraits.webp';
 import krakowPlates from '@/assets/img/gliwice-brass-plates.webp';
-import krakowKlub from '@/assets/img/gliwice-klub-dzieciecy.webp'; // galeria alahamora.pl (DSA_7731), kadr pionowy
+import krakowKlub from '@/assets/img/krakow-kids-corner.webp'; // AI, 04.12
 import krakowTelefon from '@/assets/img/gliwice-telefon.webp'; // zdjęcie z galerii alahamora.pl (DSA_7907), kadr pionowy
 
 import katowiceHero from '@/assets/img/katowice-hero.webp'; // AI (Gemini), 04.12
