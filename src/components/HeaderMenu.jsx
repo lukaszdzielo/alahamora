@@ -9,7 +9,7 @@ import scrollToId from '@/lib/scrollToId';
 // na węższych ekranach (CSS: max-width 980px) chowa się pod przyciskiem „hamburger”.
 // Okrągły przycisk z drzwiami = powrót do ekranu wyboru lokalu (na telefonie obok hamburgera).
 // id sekcji, które istnieją na stronie miasta
-const SECTIONS = ['menu', 'gildia', 'lokal', 'oferta', 'galeria', 'kontakt'];
+const SECTIONS = ['menu', 'dormitorium', 'lokal', 'oferta', 'galeria', 'kontakt'];
 
 function ExitLink({ className }) {
   return (

@@ -2762,7 +2762,7 @@ html[data-entering] .notice-wrap {
   50% { opacity: 1; }
 }
 
-/* kapelusz na końcu nagłówka „Co czeka w Gildii” – sekcja potrzebuje więcej miejsca u góry,
+/* kapelusz na końcu nagłówka „Co czeka w Dormitorium” – sekcja potrzebuje więcej miejsca u góry,
    inaczej kapelusz wystaje poza nią i jest ucięty (np. przy 1100 px) */
 .rv-anchor { position: relative; display: inline-block; }
 .features:has(.rv--hat) { padding-top: max(clamp(110px, 12vw, 170px), 260px); }

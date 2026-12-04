@@ -50,13 +50,13 @@ export const cities = {
     themeColor: '#0F2621',
     og: '/og/krakow.jpg', // obrazek do udostępnień 1200×630 (public/og)
     theme: 'krakow', // zieleń + srebro
-    nav: ['Menu', 'Gildia', 'Oferta', 'Galeria', 'Blog', 'Kontakt'],
-    h1: { before: 'Gildia Czarodziejów w ', em: 'Krakowie' },
+    nav: ['Menu', 'Dormitorium', 'Oferta', 'Galeria', 'Blog', 'Kontakt'],
+    h1: { before: 'Magiczne dormitorium w ', em: 'Krakowie' },
     lead:
-      'Sto metrów niezwykłej atmosfery: antyki, magiczne przebrania i najbardziej różowy pokój. Wpadnij na dymiący eliksir, lody spaghetti albo obiad.',
+      'Kamienica na Kazimierzu, w której mugole na chwilę stają się czarodziejami: zielony pokój wspólny, skrzypiące regały i eliksiry parujące w kociołkach. Wpadnij na kawę, deser albo obiad.',
     hero: {
       src: krakowHero,
-      alt: 'Zielony salon z antycznymi fotelami',
+      alt: 'Zielony pokój wspólny z antycznymi fotelami',
       position: '60% 45%',
     },
     address: 'ul. Józefa 18, Kraków',
@@ -67,53 +67,53 @@ export const cities = {
     openingHours: { opens: '12:00', closes: '21:00' }, // codziennie – do danych strukturalnych
     notice: {
       icon: 'door',
-      title: 'Od teraz wchodzisz bez wejściówek',
-      text: 'Możesz wpaść spontanicznie na kawę, deser lub obiad. Rezerwacja przyda się przy większej grupie.',
+      title: 'Od poniedziałku do czwartku bez rezerwacji',
+      text: 'Wpadnij spontanicznie na kawę, deser lub obiad. Przy większej grupie zarezerwuj stolik.',
       button: { label: 'Zarezerwuj stolik', href: null }, // rezerwacje – na razie nieaktywny
     },
     features: {
-      id: 'gildia',
+      id: 'dormitorium',
       frost: [1, 4, 6], // lustra, na których co jakiś czas osiada szron (indeksy od 0)
-      title: 'Co czeka w Gildii',
-      lead: 'Wnętrze nasycone historiami, antykami i magią. Do świata czarów przeniesiesz się tu bez względu na wiek.',
+      title: 'Co czeka w Dormitorium',
+      lead: 'Kamienica pełna historii, antyków i drobnej magii. List ze szkoły czarodziejów nie jest potrzebny – wpuszczamy w każdym wieku.',
       items: [
-        { img: krakowPinkRoom, title: 'Najbardziej różowy pokój', text: 'Pastelowe barwy, porcelana i kwiaty pod sufitem. Zachwyci każdego miłośnika różu.' },
-        { img: krakowForest, title: '100 metrów niezwykłej atmosfery', text: 'Każdy detal tworzy zaczarowany klimat, od zielonych sklepień po złocone fotele.' },
-        { img: krakowPinkTea, title: 'Magiczne przebrania', text: 'Wybierz strój i poczuj się jak prawdziwy czarodziej w zaczarowanym świecie.' },
-        { img: krakowKlub, title: 'Kameralny klub dziecięcy', text: 'Przestrzeń tylko dla najmłodszych czarodziejów, pełna zabawy i przygód.' },
-        { img: krakowTelefon, title: 'Gry i książki', text: 'Regał z grami i książkami zadowoli niejednego czarodzieja. Tu nie da się nudzić.' },
-        { img: krakowCamera, title: 'Miejsca do zdjęć', text: 'Każdy zakątek jest gotowy, by uwiecznić magiczne chwile.' },
-        { img: krakowBall, title: 'Myślodsiewnia i papier marzeń', text: 'Zostaw to, o czym chcesz zapomnieć, i zasiej nowe marzenia.' },
-        { img: krakowTeapot, title: 'Pokój pełen antyków', text: 'Mosiądz, porcelana i przedmioty z historią na każdej półce.' },
+        { img: krakowPinkRoom, title: 'Pokój Amortencji', text: 'Pastelowe barwy, porcelana i kwiaty pod sufitem. Pachnie dokładnie tym, co lubisz najbardziej.' },
+        { img: krakowForest, title: 'Zakazany Las', text: 'Sklepienie w pnączach, złocone fotele i światło świec. Wejść można, zgubić się też.' },
+        { img: krakowPinkTea, title: 'Szafa z szatami', text: 'Wybierz szatę i spiczasty kapelusz, a herbatę wypijesz jak prawdziwy czarodziej.' },
+        { img: krakowKlub, title: 'Kącik pierwszorocznych', text: 'Przestrzeń dla najmłodszych adeptów: zabawki, książeczki i zagadki do rozwiązania.' },
+        { img: krakowTelefon, title: 'Dział ksiąg zakazanych', text: 'Regał z planszówkami i starymi księgami. Tu nie da się nudzić.' },
+        { img: krakowCamera, title: 'Kadry do Proroka', text: 'Stary aparat, lustra w złoconych ramach i zakątki, które same proszą o zdjęcie.' },
+        { img: krakowBall, title: 'Lekcja wróżbiarstwa', text: 'Zapisz życzenie na zwoju i zostaw je przy kryształowej kuli. Kto wie, może się spełni.' },
+        { img: krakowTeapot, title: 'Pokój Życzeń', text: 'Pojawia się, gdy go potrzebujesz: mosiądz, porcelana i przedmioty z duszą na każdej półce.' },
       ],
     },
     menu: {
       layout: 'list', // Kraków: zdjęcie + lista; Katowice: łuki
       title: 'Dania, których nie ma nigdzie indziej',
-      lead: 'Dymiące eliksiry, lody spaghetti, kultowy MystiCat i pyszne obiady.',
+      lead: 'Dymiące eliksiry, lody w kociołku, deser Sowa Pocztowa i domowe obiady.',
       image: krakowPotions,
       imageAlt: 'Kolorowe eliksiry',
       items: [
-        { img: krakowPotions, title: 'Dymiące eliksiry', text: 'Napoje, które parują, mienią się i zmieniają kolor.' },
-        { icon: 'ice', title: 'Lody spaghetti', text: 'Deser, który wygląda jak obiad. Spróbuj go odróżnić.' },
-        { img: foodMysticat, title: 'MystiCat', text: 'Kultowy deser w kształcie kota na kolorowej posypce.' },
-        { img: foodBeet, title: 'Dania obiadowe', text: 'Pyszne dania na ciepło, gdy magia wzbudzi apetyt.' },
+        { img: krakowPotions, title: 'Eliksir Wielosokowy', text: 'Napoje, które parują, mienią się i zmieniają kolor w trakcie picia.' },
+        { icon: 'ice', title: 'Lody w kociołku', text: 'Gałki lodów w miniaturowym kociołku, otulone mgłą.' },
+        { img: foodMysticat, title: 'Sowa Pocztowa', text: 'Deser w kształcie sowy na kolorowej posypce.' },
+        { img: foodBeet, title: 'Uczta powitalna', text: 'Domowe dania na ciepło, gdy magia wzbudzi apetyt.' },
       ],
       menuUrl: '#', // TODO: link do pełnego menu Krakowa
     },
     offers: {
       title: 'Urodziny, klasy i rodzinne okazje',
-      lead: 'Urodziny, wycieczki szkolne i rodzinne uroczystości w Gildii. Przygotujemy menu i atrakcje pod Twoją okazję.',
+      lead: 'Urodziny, wycieczki szkolne i rodzinne uroczystości w Dormitorium. Przygotujemy menu i atrakcje pod Twoją okazję.',
       items: [
-        { icon: 'cake', title: 'Urodziny', text: 'Magiczne przyjęcie z przebraniami i menu dla młodych czarodziejów.' },
-        { icon: 'group', title: 'Grupy i szkoły', text: 'Wycieczki klasowe i wyjścia zorganizowane do Gildii.' },
-        { icon: 'wand', title: 'Imprezy okolicznościowe', text: 'Chrzciny, komunie, rocznice i spotkania w czarodziejskim wnętrzu.' },
-        { icon: 'paper', title: 'Voucher jak z gazety', text: 'Prezent w formie strony z magicznej gazety, mailem albo na miejscu.' },
+        { icon: 'cake', title: 'Urodziny z Ceremonią Przydziału', text: 'Przebrania, przydział do domów i menu dla młodych czarodziejów.' },
+        { icon: 'group', title: 'Wycieczka pierwszorocznych', text: 'Wyjścia klasowe i grupy zorganizowane w czarodziejskim wnętrzu.' },
+        { icon: 'wand', title: 'Imprezy okolicznościowe', text: 'Chrzciny, komunie, rocznice i spotkania przy wspólnym stole.' },
+        { icon: 'paper', title: 'List z zaproszeniem', text: 'Voucher w lakowanej kopercie, mailem albo do odebrania na miejscu.' },
       ],
     },
     gallery: {
-      title: 'Zajrzyj do Gildii',
-      lead: 'Zielone salony, mosiężne talerze na kaflach i kamienna twarz w gąszczu.',
+      title: 'Zajrzyj do Dormitorium',
+      lead: 'Zielony pokój wspólny, mosiężne talerze na kaflach i kamienna twarz w gąszczu pnączy.',
       url: null, // galeria Krakowa – link na razie nieaktywny
       // ramy: kolejno dla 12 miejsc na ścianie (patrz Gallery.jsx)
       frames: ['silver-orn', 'black', 'gothic-gold', 'oval-wood', 'wood', 'arch-silver', 'black-orn-gold', 'oval-gold', 'gothic-black', 'gold', 'wood-orn', 'bronze'],
@@ -122,19 +122,19 @@ export const cities = {
         { img: krakowPlates, caption: 'Mosiężne talerze', fx: { twinkle: 4, gleam: true } },
         { img: krakowFace, caption: 'Kamienna twarz', fx: { dust: 2, flicker: [[9, 45, 12], [80, 47, 12]] } },
         { img: krakowBall, alt: 'Kryształowa kula', fx: { twinkle: 5 } },
-        { img: krakowTeapot, caption: 'Antyki', fx: { gleam: true } },
-        { img: krakowPotions, caption: 'Eliksiry', fx: { hue: true, dust: 9 } },
-        { img: krakowForest, caption: 'Zielone sklepienie', fx: { twinkle: 6 } },
+        { img: krakowTeapot, caption: 'Pokój Życzeń', fx: { gleam: true } },
+        { img: krakowPotions, caption: 'Lekcja eliksirów', fx: { hue: true, dust: 9 } },
+        { img: krakowForest, caption: 'Zakazany Las', fx: { twinkle: 6 } },
         { img: krakowPinkTea, alt: 'Herbata w różowej porcelanie', fx: { gleam: true } },
         { img: krakowCamera, caption: 'Kącik do zdjęć', fx: { flash: true } },
-        { img: krakowPinkRoom, caption: 'Różowy pokój', fx: { twinkle: 3 } },
-        { img: krakowHero, caption: 'Zielony salon', fx: { dust: 4 } },
-        { img: foodMysticat, caption: 'MystiCat', fx: { twinkle: 7 } },
+        { img: krakowPinkRoom, caption: 'Pokój Amortencji', fx: { twinkle: 3 } },
+        { img: krakowHero, caption: 'Pokój wspólny', fx: { dust: 4 } },
+        { img: foodMysticat, caption: 'Sowa Pocztowa', fx: { twinkle: 7 } },
       ],
     },
     contact: {
-      title: 'Odwiedź Gildię w Krakowie',
-      lead: 'Bez wejściówek i bez planowania. Drzwi Gildii są otwarte codziennie od południa.',
+      title: 'Odwiedź Dormitorium w Krakowie',
+      lead: 'Znajdziesz nas na Kazimierzu, w kamienicy przy ulicy Józefa. Drzwi otwieramy codziennie w południe – bez hasła.',
       hoursLong: 'Poniedziałek–niedziela, 12:00–21:00',
       mapQuery: 'ul. Józefa 18, Kraków',
       coords: [50.050717, 19.9446858], // ul. Józefa 18 (Nominatim/OSM) – środek mapy i miejsce pieczęci
@@ -143,7 +143,7 @@ export const cities = {
       mapsUrl: 'https://www.google.com/maps/search/?api=1&query=ul.+J%C3%B3zefa+18+Krak%C3%B3w',
       // link z ich stopki (ikona „G”) – okno „Napisz opinię” wizytówki Google
       reviews: { href: null, label: 'Oceń nas w Google' }, // lokal fikcyjny – przycisk nieaktywny
-      other: { slug: 'katowice', img: katowicePortraits, title: 'Zajrzyj też do Katowic', text: 'Magiczna kawiarnia przy Stawowej: bubble tea i ruchome obrazy.' },
+      other: { slug: 'katowice', img: katowicePortraits, title: 'Zajrzyj też do Katowic', text: 'Granatowa pracownia przy Stawowej: ruchome obrazy, Amortencja i wróżby z fusów.' },
     },
     effects: { lamps: false, revelio: true },
     revelio: krakowRevelio, // ukryte rysunki pod różdżką (src/data/revelio.js)
@@ -243,7 +243,7 @@ export const cities = {
       seal: 'red', // 'red' | 'green' | 'navy'
       mapsUrl: 'https://www.google.com/maps/search/?api=1&query=ul.+Stawowa+7+Katowice',
       reviews: { href: null, label: 'Opinie w Google' }, // lokal fikcyjny – przycisk nieaktywny
-      other: { slug: 'krakow', img: krakowHero, title: 'Zajrzyj też do Krakowa', text: 'Gildia Czarodziejów: zielone salony, klub dziecięcy i lody spaghetti.' },
+      other: { slug: 'krakow', img: krakowHero, title: 'Zajrzyj też do Krakowa', text: 'Dormitorium na Kazimierzu: Pokój Amortencji, kącik pierwszorocznych i lody w kociołku.' },
     },
     effects: { lamps: true, revelio: false },
   },

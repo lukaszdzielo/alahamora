@@ -27,7 +27,7 @@ export const krakowRevelio = {
     { draw: 'kapelusz', w: 120, rotate: 18, pos: { left: 'calc(50% - 60px)', top: '64px' }, hide: 'desktop' },
     { ink: 'Psst… szukasz czegoś?', pos: { left: '50%', top: '22px', translate: 'calc(-50% + 60px) 0', textAlign: 'center' }, hide: 'desktop' },
   ],
-  // kapelusz siedzi na końcu nagłówka „Co czeka w Gildii” (renderuje go Features)
+  // kapelusz siedzi na końcu nagłówka „Co czeka w Dormitorium” (renderuje go Features)
   featuresTitle: { draw: 'kapelusz', w: 250, rotate: 24, mobileW: 150 },
   // „Psst…” tuż obok kapelusza (desktop) – też przypięte do nagłówka
   featuresTitleNote: { ink: 'Psst… szukasz czegoś?', hide: 'mobile' },

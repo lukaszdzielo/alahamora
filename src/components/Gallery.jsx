@@ -5,7 +5,7 @@ import SectionHead from './SectionHead';
 import Tiles from './Tiles';
 import Revelio from './Revelio';
 
-// „Zajrzyj do środka / do Gildii” – ściana z kafli i obrazy w różnych ramach,
+// „Zajrzyj do środka / do Dormitorium” – ściana z kafli i obrazy w różnych ramach,
 // rozmieszczone jak w salonie (siatka 12 kolumn × 10 rzędów).
 // Każde miejsce: [kolumny, rzędy, wcięcie w komórce] – desktop (12 kolumn × 10 rzędów)
 // oraz osobny, też nieregularny układ na telefon (6 kolumn × 25 rzędów).

@@ -7,7 +7,7 @@ import MirrorCard from './MirrorCard';
 import Lamp from './Lamp';
 import Revelio, { RevealItem } from './Revelio';
 
-// „Co czeka w Gildii” / „Co czeka za drzwiami” – pozioma karuzela zwierciadeł.
+// „Co czeka w Dormitorium” / „Co czeka za drzwiami” – pozioma karuzela zwierciadeł.
 // Przewijanie: natywny scroll z scroll-snap (działa też palcem i touchpadem),
 // strzałki tylko przesuwają tor o szerokość jednej karty.
 // [lewo %, opóźnienie s, czas s, rozmiar px]
