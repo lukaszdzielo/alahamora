@@ -16,7 +16,7 @@ import krakowPlates from '@/assets/img/gliwice-brass-plates.webp';
 import krakowKlub from '@/assets/img/gliwice-klub-dzieciecy.webp'; // galeria alahamora.pl (DSA_7731), kadr pionowy
 import krakowTelefon from '@/assets/img/gliwice-telefon.webp'; // zdjęcie z galerii alahamora.pl (DSA_7907), kadr pionowy
 
-import katowiceHero from '@/assets/img/katowice-hero.webp';
+import katowiceHero from '@/assets/img/katowice-hero.webp'; // AI (Gemini), 04.12
 import katowicePortraits from '@/assets/img/katowice-moving-portraits.webp';
 import katowiceBooth from '@/assets/img/katowice-booth.webp';
 import katowicePlate from '@/assets/img/katowice-plate.webp';
@@ -163,7 +163,7 @@ export const cities = {
     hero: {
       src: katowiceHero,
       alt: 'Granatowa sala z obrazami w złotych ramach',
-      position: '70% 40%',
+      position: '62% 45%', // drzwi na środku kadru (także w ramie na ekranie wyboru)
     },
     address: 'ul. Stawowa 7, Katowice',
     addressShort: 'ul. Stawowa 7',
