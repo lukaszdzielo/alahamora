@@ -30,7 +30,7 @@ import foodOwl from '@/assets/img/food-owl-dessert.webp'; // AI, 04.12
 import foodBagel from '@/assets/img/food-rainbow-bagel.webp'; // AI, 04.12
 import krakowPotions from '@/assets/img/krakow-potions.webp'; // AI, 04.12
 import krakowFace from '@/assets/img/krakow-stone-face.webp'; // AI, 04.12
-import katowiceBlueHall from '@/assets/img/katowice-blue-hall.webp';
+import katowiceBlueHall from '@/assets/img/katowice-blue-hall.webp'; // AI, 04.12
 import katowiceSconces from '@/assets/img/katowice-sconces.webp'; // AI, 04.12
 import katowiceDoors from '@/assets/img/katowice-doors.webp'; // AI, 04.12
 import katowiceLanterns from '@/assets/img/katowice-lanterns.webp'; // AI, 04.12
