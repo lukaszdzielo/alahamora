@@ -10,7 +10,7 @@ import krakowForest from '@/assets/img/krakow-green-vault.webp'; // AI, 04.12
 import krakowPinkTea from '@/assets/img/gliwice-pink-tea.webp';
 import krakowCamera from '@/assets/img/krakow-camera.webp'; // AI, 04.12
 import krakowBall from '@/assets/img/krakow-crystal-ball.webp'; // AI, 04.12
-import krakowTeapot from '@/assets/img/gliwice-teapot.webp';
+import krakowTeapot from '@/assets/img/krakow-teapot.webp'; // AI, 04.12
 import krakowPortraits from '@/assets/img/gliwice-portraits.webp';
 import krakowPlates from '@/assets/img/gliwice-brass-plates.webp';
 import krakowKlub from '@/assets/img/krakow-kids-corner.webp'; // AI, 04.12
