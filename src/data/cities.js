@@ -22,7 +22,7 @@ import katowiceBooth from '@/assets/img/katowice-booth.webp'; // AI, 04.12
 import katowicePlate from '@/assets/img/katowice-flower-tea.webp'; // AI, 04.12
 import katowiceNook from '@/assets/img/katowice-cellar.webp'; // AI, 04.12
 import foodCake from '@/assets/img/food-cake.webp'; // AI, 04.12
-import foodBeet from '@/assets/img/food-beet-dish.webp';
+import foodBeet from '@/assets/img/food-dinner.webp'; // AI, 04.12
 import katowiceNapoje from '@/assets/img/katowice-drinks.webp'; // AI, 04.12
 import katowiceWege from '@/assets/img/katowice-veggie.webp'; // AI, 04.12
 
