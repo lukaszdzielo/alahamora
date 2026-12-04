@@ -8,6 +8,7 @@ import krakowHero from '@/assets/img/krakow-hero.webp'; // AI (Gemini), 04.12
 import krakowPinkRoom from '@/assets/img/krakow-pink-room.webp'; // AI, 04.12
 import krakowForest from '@/assets/img/krakow-green-vault.webp'; // AI, 04.12
 import krakowPinkTea from '@/assets/img/krakow-pink-tea.webp'; // AI, 04.12
+import krakowWardrobe from '@/assets/img/krakow-wardrobe.webp'; // AI, 04.12
 import krakowCamera from '@/assets/img/krakow-camera.webp'; // AI, 04.12
 import krakowBall from '@/assets/img/krakow-crystal-ball.webp'; // AI, 04.12
 import krakowTeapot from '@/assets/img/krakow-teapot.webp'; // AI, 04.12
@@ -79,7 +80,7 @@ export const cities = {
       items: [
         { img: krakowPinkRoom, title: 'Pokój Amortencji', text: 'Pastelowe barwy, porcelana i kwiaty pod sufitem. Pachnie dokładnie tym, co lubisz najbardziej.' },
         { img: krakowForest, title: 'Zakazany Las', text: 'Sklepienie w pnączach, złocone fotele i światło świec. Wejść można, zgubić się też.' },
-        { img: krakowPinkTea, title: 'Szafa z szatami', text: 'Wybierz szatę i spiczasty kapelusz, a herbatę wypijesz jak prawdziwy czarodziej.' },
+        { img: krakowWardrobe, title: 'Szafa z szatami', text: 'Wybierz szatę i spiczasty kapelusz, a herbatę wypijesz jak prawdziwy czarodziej.' },
         { img: krakowKlub, title: 'Kącik pierwszorocznych', text: 'Przestrzeń dla najmłodszych adeptów: zabawki, książeczki i zagadki do rozwiązania.' },
         { img: krakowTelefon, title: 'Dział ksiąg zakazanych', text: 'Regał z planszówkami i starymi księgami. Tu nie da się nudzić.' },
         { img: krakowCamera, title: 'Kadry do Proroka', text: 'Stary aparat, lustra w złoconych ramach i zakątki, które same proszą o zdjęcie.' },
