@@ -29,7 +29,7 @@ import katowiceWege from '@/assets/img/katowice-wege.webp'; // alahamora.pl alah
 import foodMysticat from '@/assets/img/food-mysticat.webp';
 import foodBagel from '@/assets/img/food-rainbow-bagel.webp';
 import krakowPotions from '@/assets/img/krakow-potions.webp'; // AI, 04.12
-import krakowFace from '@/assets/img/gliwice-stone-face.webp';
+import krakowFace from '@/assets/img/krakow-stone-face.webp'; // AI, 04.12
 import katowiceBlueHall from '@/assets/img/katowice-blue-hall.webp';
 import katowiceSconces from '@/assets/img/katowice-sconces.webp';
 import katowiceDoors from '@/assets/img/katowice-doors.webp';
@@ -120,7 +120,7 @@ export const cities = {
       items: [
         { img: krakowPortraits, caption: 'Galeria portretów', fx: { flicker: [[30.5, 19, 9], [70.5, 30.5, 8]] } }, // kinkiety
         { img: krakowPlates, caption: 'Mosiężne talerze', fx: { twinkle: 4, gleam: true } },
-        { img: krakowFace, caption: 'Kamienna twarz', fx: { dust: 2, flicker: [[9, 45, 12], [80, 47, 12]] } },
+        { img: krakowFace, caption: 'Kamienna twarz', fx: { dust: 2, flicker: [[19.5, 46, 10], [80, 45, 10]] } }, // latarenki
         { img: krakowBall, alt: 'Kryształowa kula', fx: { twinkle: 5 } },
         { img: krakowTeapot, caption: 'Pokój Życzeń', fx: { gleam: true } },
         { img: krakowPotions, caption: 'Lekcja eliksirów', fx: { hue: true, dust: 9 } },
