@@ -1213,6 +1213,9 @@ a { color: inherit; }
     font-size: 19px;
     line-height: 1.25;
     letter-spacing: .03em;
+    /* długie słowa (np. „pierwszorocznych”) mają w danych miękki dywiz (\u00AD) – łamią się z „-”
+       tylko na wąskich proporcach (telefon ≤ 400 px); to zabezpieczenie dla innych długich słów */
+    overflow-wrap: break-word;
   }
 
   & .banner__price {

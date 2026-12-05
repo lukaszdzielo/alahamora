@@ -107,8 +107,8 @@ export const cities = {
       lead: 'Urodziny, wycieczki szkolne i rodzinne uroczystości w Dormitorium. Przygotujemy menu i atrakcje pod Twoją okazję.',
       items: [
         { icon: 'cake', title: 'Urodziny z Ceremonią Przydziału', text: 'Przebrania, przydział do domów i menu dla młodych czarodziejów.' },
-        { icon: 'group', title: 'Wycieczka pierwszorocznych', text: 'Wyjścia klasowe i grupy zorganizowane w czarodziejskim wnętrzu.' },
-        { icon: 'wand', title: 'Imprezy okolicznościowe', text: 'Chrzciny, komunie, rocznice i spotkania przy wspólnym stole.' },
+        { icon: 'group', title: 'Wycieczka pierwszo\u00ADrocznych', text: 'Wyjścia klasowe i grupy zorganizowane w czarodziejskim wnętrzu.' },
+        { icon: 'wand', title: 'Imprezy okoliczno\u00ADściowe', text: 'Chrzciny, komunie, rocznice i spotkania przy wspólnym stole.' },
         { icon: 'paper', title: 'List z zaproszeniem', text: 'Voucher w lakowanej kopercie, mailem albo do odebrania na miejscu.' },
       ],
     },
